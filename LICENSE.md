@@ -17,7 +17,7 @@ link to https://github.com/retro-trans/Medarot-Girls-Mission, name the license, 
 ## Not covered
 
 - **The game.** *Medarot Girls Mission*, its script, characters, music and artwork belong to their owners, including Imagineer and Rocket Company.
-  The screenshots in `work/ui/screens/` and any box art shown for this project contain that artwork. These licenses cover only our own work and
+  The screenshots in `work/ui/screens/` and the cover in `docs/social-preview.png` show that artwork. These licenses cover only our own work and
   give no rights to the game.
 - **The font.** Fusion Pixel Font in `tools/fonts/`, including its glyphs in the patched game, stays under the SIL Open Font License 1.1.
   Its license texts, and those of the fonts it is built from, are in `tools/fonts/licenses-12px/` and `tools/fonts/licenses-10px/`.

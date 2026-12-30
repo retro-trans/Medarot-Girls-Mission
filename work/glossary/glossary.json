@@ -1,0 +1,6586 @@
+{
+ "characters": [
+  {
+   "jp": "豊穣　みのり",
+   "short_jp": "みのり",
+   "en": "Minori Houjou",
+   "short_en": "Minori",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); nintendoeverything.com (press romanisation); medarotsha.jp/medagm/characters. Medapedia: Minori Hojo",
+   "notes": "First-year, Medaka Agricultural High; heroine of the Kabuto version. Sunny, impulsive, a beginner; people brighten up around her. Bickers casually with Metabee, polite to seniors. Calls Mizuho \"Captain\" (Mizuho-buchou), Laura \"Laura\" (-san). Partner Metabee, once her mother's. Chapter 00."
+  },
+  {
+   "jp": "谷川　みずほ",
+   "short_jp": "みずほ",
+   "en": "Mizuho Tanigawa",
+   "short_en": "Mizuho",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters",
+   "notes": "Third-year, president of Medaka's Robattle Club. Bespectacled Medarot otaku, kind, timid, teary; gushes about parts. Soft polite speech. Calls Minori \"Houjou\" (-san), Metabee \"Metabee\" (-kun), Yami \"Ao\" (-chan; Yami is her younger cousin). Partner Pompom-Mate (never speaks). Chapter 01."
+  },
+  {
+   "jp": "海堂　めぐみ",
+   "short_jp": "めぐみ",
+   "en": "Megumi Kaidou",
+   "short_en": "Megumi",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); nintendoeverything.com (press romanisation); medarotsha.jp/medagm/characters. Medapedia: Megumi Kaido",
+   "notes": "First-year, Teiou High; heroine of the Kuwagata version. Sheltered daughter of a wealthy family. Gentle, self-deprecating, very polite to everyone, even her Medarot; steel underneath. Calls Toki \"Toki\", Arisu \"Arisu\", Rokusho \"Rokusho\" (-san; dropped at the climax). Partner Rokusho. Chapter 02."
+  },
+  {
+   "jp": "麻生　とき",
+   "short_jp": "とき",
+   "en": "Toki Asou",
+   "short_en": "Toki",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters. Medapedia: Toki Aso",
+   "notes": "First-year, Teiou High; founded its Robattle Club. Megumi's childhood friend, father and uncle sit in the Diet, grandmother heads the Asou Group. Wants to go into politics and change the country's regulations. Bossy, proud, sharp; feminine and commanding. Uses bare given names. Partner Roll Beauty (never speaks). Chapter 03."
+  },
+  {
+   "jp": "七星　つばさ",
+   "short_jp": "つばさ",
+   "en": "Tsubasa Nanahoshi",
+   "short_en": "Tsubasa",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters",
+   "notes": "Second-year, Arakawa Girls' High. Out to be the strongest Medarot Idol. Loud, vain, never gives up; on stage speaks of herself as \"Tsubasa\". Calls Ichiko and Kei by bare name, Laura \"my lady\" (onee-sama). Partner Peppercat (never speaks). Chapter 04."
+  },
+  {
+   "jp": "鶴来　一子",
+   "short_jp": "一子",
+   "en": "Ichiko Tsurugi",
+   "short_en": "Ichiko",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters",
+   "notes": "Second-year, Arakawa Girls' High; friend of Tsubasa. Tough gyaru look that frightens Sakura; looks after younger siblings. Blunt gyaru slang (first person \"aashi\"), soft heart. Befriends Sayuri. Partner Bluesdog (never speaks). Chapter 05."
+  },
+  {
+   "jp": "坂田　リコ",
+   "short_jp": "リコ",
+   "en": "Riko Sakata",
+   "short_en": "Riko",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters",
+   "notes": "\"2nd class\" student at Naniwa MR Academy; granddaughter and pupil of the Robattle master Rio Sakata. Osaka dialect, brash, quick-tempered, protective of Sakura. Once idolised Mirei: \"Big Sis Tatami\". Partner Mad Juggler. Chapter 06."
+  },
+  {
+   "jp": "後藤　さくら",
+   "short_jp": "さくら",
+   "en": "Sakura Gotou",
+   "short_en": "Sakura",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters. Medapedia: Sakura Goto",
+   "notes": "\"1st class\" student at Naniwa MR Academy; its best Robattler. Painfully shy: long pauses, broken, whispered lines. Calls Riko \"Riko\" (-chan), Koi \"Koi\" (-chan), Kanehachi \"Mr. Octopus\" (tako-san). Partner Kanehachi Mk2, who talks for her. Chapter 07."
+  },
+  {
+   "jp": "白鳥　翔子",
+   "short_jp": "翔子",
+   "en": "Shouko Shiratori",
+   "short_en": "Shouko",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters. Medapedia: Shoko Shiratori",
+   "notes": "Third-year, Nadeshiko Sports High. Former women's sumo yokozuna; scar on her forehead. Hearty, old-fashioned, honourable; sumo metaphors; laughs \"Ka-ka-ka!\". Wants to be called \"Oyakata\". Calls Koi \"Nishikino\", Kiyomi \"Shigeno\" (-kun), her Medarot \"Dai\". Partner Daichanko. Chapter 08."
+  },
+  {
+   "jp": "錦乃　こい",
+   "short_jp": "こい",
+   "en": "Koi Nishikino",
+   "short_en": "Koi",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters",
+   "notes": "First-year sports scholar, Nadeshiko Sports High. Childlike: speaks of herself as \"Koi\", simple words, \"-nanoda\", lives for meat. Calls Shouko \"Shoko-chan\", Laura \"Curly Drill\", Kanehachi \"octopus\". Partner Gokudo. Chapter 09."
+  },
+  {
+   "jp": "†漆黒の闇†",
+   "short_jp": "†漆黒の闇†",
+   "en": "†Shikkoku no Yami†",
+   "short_en": "Yami",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters; Medapedia: Shikkoku No Yami",
+   "notes": "Third-year, Fujiyoshi Info-Tech High; leader of the hacker group Night Owl, wizard class. Self-styled dark lord (the name means \"Jet-Black Darkness\"): archaic grand speech, laughs \"Nufufu\", drops into normal girl talk when flustered. Real name unknown; Mizuho calls her \"Ao\". Calls Asumi her familiar. Partner Minerouva (never speaks). Chapter 10."
+  },
+  {
+   "jp": "† 漆黒の闇 †",
+   "short_jp": "† 漆黒の闇 †",
+   "en": "†Shikkoku no Yami†",
+   "short_en": "Yami",
+   "gender": "female",
+   "source": "as above",
+   "notes": "Same character; spelling with spaces in IdxRes_GoChSel."
+  },
+  {
+   "jp": "鳴子　あすみ",
+   "short_jp": "あすみ",
+   "en": "Asumi Naruko",
+   "short_en": "Asumi",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters",
+   "notes": "Second-year, Fujiyoshi Info-Tech High. Real head of a ninja clan posing as a ninja-cosplay fan. In public mock-ninja speech (\"-de gozaru\", \"sessha\", -dono); in private ordinary, casual, modern. Calls Yami \"Lady Yami\" (Yami-sama). Partner Nin-Ninja (never speaks). Chapter 11."
+  },
+  {
+   "jp": "国城　さゆり",
+   "short_jp": "さゆり",
+   "en": "Sayuri Kunishiro",
+   "short_en": "Sayuri",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters",
+   "notes": "Third-year, top of her class at Select Defense High. Stern officer's speech; crumbles under pressure, secretly likes cute fluffy things. Calls Kiyomi \"Shigeno\". Partner Scimitar Tooth (never speaks). Chapter 12."
+  },
+  {
+   "jp": "滋野　清美",
+   "short_jp": "清美",
+   "en": "Kiyomi Shigeno",
+   "short_en": "Kiyomi",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); medarotsha.jp/medagm/characters",
+   "notes": "First-year, Select Defense High; from a family of fighter pilots. Cocky and snarky in asides, crisp military politeness aloud. Calls Sayuri \"Kunishiro-senpai\", her Medarot \"TG\". Nickname \"Soaring Iron Princess\". Partner Top Gunner. Chapter 13."
+  },
+  {
+   "jp": "六角　ケイ",
+   "short_jp": "ケイ",
+   "en": "Kei Musumi",
+   "short_en": "Kei",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); Medapedia; medarotsha.jp/medagm/characters",
+   "notes": "Second-year, Tsukuba MR Tech. A cyborg who hides it; pretty but lonely. Casual, slightly tomboyish speech, harsh to Frank. Calls Yuri \"Yuricchi\", Steinberger \"Frank\". Partner Steinberger. Chapter 14. Note the surname reading: Musumi, not Rokkaku."
+  },
+  {
+   "jp": "保良木　ユリ",
+   "short_jp": "ユリ",
+   "en": "Yuri Yasuragi",
+   "short_en": "Yuri",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); Medapedia; medarotsha.jp/medagm/characters",
+   "notes": "Fifth-year, Tsukuba MR Tech; engineer and doctor secretly cooperating with MR Corp's Charm research. Calm, warm; insists she is a \"big sister\", not a mum. Calls Kei \"Kei\" (-chan), Steinberger \"Frank\". Partner Brunhilde (never speaks). Chapter 15."
+  },
+  {
+   "jp": "土御門　ありす",
+   "short_jp": "ありす",
+   "en": "Arisu Tsuchimikado",
+   "short_en": "Arisu",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); Medapedia; medarotsha.jp/medagm/characters",
+   "notes": "First-year, Heiankyou Girls' Academy; heir of an onmyouji line, exorcist. Drowsy, drawn-out polite speech (\"~\"). Has prophetic dreams. Calls Megumi \"Megu\", Shizuka \"Shizuka\", Minori \"Minorin\". Spider shikigami Mokkun. Partner Arachno-Spider (never speaks). Chapter 16."
+  },
+  {
+   "jp": "源　静",
+   "short_jp": "静",
+   "en": "Shizuka Minamoto",
+   "short_en": "Shizuka",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); Medapedia; medarotsha.jp/medagm/characters",
+   "notes": "Third-year, Heiankyou Girls' Academy; Arisu's sworn guard, Kurama-style swordswoman with an evil eye and a cursed blade. Archaic samurai speech, sincere. Calls Arisu \"Princess\" (hime-sama), others by -dono. Partner Samurai (never speaks). Chapter 17."
+  },
+  {
+   "jp": "ラウラ・バートリ",
+   "short_jp": "ラウラ",
+   "en": "Laura Bathory",
+   "short_en": "Laura",
+   "gender": "female",
+   "source": "Medapedia; medarotsha.jp/medagm/characters",
+   "notes": "Third-year transfer student, St. Adams Girls' Academy. Foreign noblewoman hunting her family's stolen treasure; vampire hints (never state it). Haughty lady's speech. Calls Tsubasa and Kei \"kitten\", Metabee \"knight\", Ran by bare name. Partner Whip World (never speaks). Chapter 18."
+  },
+  {
+   "jp": "涼風　蘭",
+   "short_jp": "蘭",
+   "en": "Ran Suzukaze",
+   "short_en": "Ran",
+   "gender": "female",
+   "source": "renote.net/articles/6546 (furigana); Medapedia; medarotsha.jp/medagm/characters",
+   "notes": "Second-year, St. Adams Girls' Academy; theatrical, princely Takarazuka-style speech, devoted to Laura: always \"Lady Laura\" (Laura-sama), cold to others. Idolises the actor Makoto Daichi. A girl: do not write her as a man. Partner Barbe Bleue. Chapter 19."
+  },
+  {
+   "jp": "火村　まとい",
+   "short_jp": "まとい",
+   "en": "Matoi Himura",
+   "short_en": "Matoi",
+   "gender": "female",
+   "source": "wicurio.com/medarotgm (as romanised there; reading not printed on the page)",
+   "notes": "Tower of Fire buddy, partner Fret Beat (guitar). Cheerful, ordinary speech."
+  },
+  {
+   "jp": "風香　凛",
+   "short_jp": "凛",
+   "en": "Rin Fuuka",
+   "short_en": "Rin",
+   "gender": "female",
+   "source": "wicurio.com/medarotgm (as romanised there; reading not printed on the page)",
+   "notes": "Tower of Wind buddy, partner Slap Beat. Timid."
+  },
+  {
+   "jp": "山並　景子",
+   "short_jp": "景子",
+   "en": "Keiko Yamanami",
+   "short_en": "Keiko",
+   "gender": "female",
+   "source": "wicurio.com/medarotgm (as romanised there; reading not printed on the page)",
+   "notes": "Tower of Mountain buddy, partner Melody Beat (keyboard). Drawling airhead (\"~desu~\")."
+  },
+  {
+   "jp": "林田　こずえ",
+   "short_jp": "こずえ",
+   "en": "Kozue Hayashida",
+   "short_en": "Kozue",
+   "gender": "female",
+   "source": "wicurio.com/medarotgm (as romanised there; reading not printed on the page)",
+   "notes": "Tower of Forest buddy, partner Blast Beat. Rough, boyish (\"-daze\")."
+  },
+  {
+   "jp": "鈴丸　茜",
+   "short_jp": "茜",
+   "en": "Akane Suzumaru",
+   "short_en": "Akane",
+   "gender": "female",
+   "source": "nintendoeverything.com (press romanisation)",
+   "notes": "Tower buddy, partner Asterios. Boyish girl, first person \"boku\"."
+  },
+  {
+   "jp": "リリィ・ルージュ",
+   "short_jp": "リリィ",
+   "en": "Lily Rouge",
+   "short_en": "Lily",
+   "gender": "female",
+   "source": "nintendoeverything.com (press romanisation)",
+   "notes": "Tower buddy, partner God Emperor. Foreigner with comic broken Japanese (\"-desu\", \"-ne\")."
+  },
+  {
+   "jp": "綾野　くるみ",
+   "short_jp": "くるみ",
+   "en": "Kurumi Ayano",
+   "short_en": "Kurumi",
+   "gender": "female",
+   "source": "nintendoeverything.com (press romanisation)",
+   "notes": "Tower buddy, partner Arcbeetle. Cheerful."
+  },
+  {
+   "jp": "多田羅美麗",
+   "short_jp": "美麗",
+   "en": "Mirei Tatara",
+   "short_en": "Mirei",
+   "gender": "female",
+   "source": "reading in kana in the game script",
+   "notes": "Villain. MR Corp executive, developer of OGRES, organiser of the cup and its referee in disguise. First to show the Ogre Phenomenon over 20 years ago, nicknamed \"the Witch\"; stopped by Minori's mother, Rokusho's former partner, pupil of Rio Sakata. Elegant, mocking, adult feminine speech. Partner Artemis. Usually called \"Tatara\"; Rokusho says \"Mirei\"."
+  },
+  {
+   "jp": "審判",
+   "short_jp": "審判",
+   "en": "Referee",
+   "short_en": "Referee",
+   "gender": "female",
+   "source": "game text",
+   "notes": "Polite announcer. She is Mirei in disguise: give nothing away until the reveal."
+  },
+  {
+   "jp": "女子生徒",
+   "short_jp": "女子生徒",
+   "en": "Schoolgirl",
+   "short_en": "Schoolgirl",
+   "gender": "female",
+   "source": "docs/ui_terms.md",
+   "notes": "Generic opponents."
+  },
+  {
+   "jp": "セレクト隊員",
+   "short_jp": "セレクト隊員",
+   "en": "Select Officer",
+   "short_en": "Select Officer",
+   "gender": "unspecified",
+   "source": "docs/ui_terms.md (Select Force); Medapedia: Select Corps",
+   "notes": "Ends sentences with \"de arimasu\": clipped police talk (\"Sir!\", \"Affirmative!\")."
+  },
+  {
+   "jp": "ロボロボ団",
+   "short_jp": "ロボロボ団",
+   "en": "RoboRobo Gang",
+   "short_en": "RoboRobo",
+   "gender": "unspecified",
+   "source": "Medapedia",
+   "notes": "Series villains. Table name here."
+  },
+  {
+   "jp": "神依　ナギ",
+   "short_jp": "ナギ",
+   "en": "Nagi Kamui",
+   "short_en": "Nagi",
+   "gender": "male",
+   "source": "Medapedia, Characters in Medarot Dual; surname reading own",
+   "notes": "Hero of Medarot Dual; leftover entry."
+  },
+  {
+   "jp": "神依　ナミ",
+   "short_jp": "ナミ",
+   "en": "Nami Kamui",
+   "short_en": "Nami",
+   "gender": "female",
+   "source": "Medapedia, Characters in Medarot Dual; surname reading own",
+   "notes": "Heroine of Medarot Dual; leftover entry."
+  },
+  {
+   "jp": "シミュレーター",
+   "short_jp": "シミュレーター",
+   "en": "Simulator",
+   "short_en": "Simulator",
+   "gender": "none",
+   "source": "own",
+   "notes": "Training opponent."
+  },
+  {
+   "jp": "ポチ",
+   "short_jp": "ポチ",
+   "en": "Pochi",
+   "short_en": "Pochi",
+   "gender": "none",
+   "source": "own",
+   "notes": "Test entry, a dog's name."
+  },
+  {
+   "jp": "エネミー",
+   "short_jp": "エネミー",
+   "en": "Enemy",
+   "short_en": "Enemy",
+   "gender": "none",
+   "source": "own",
+   "notes": "Test entry."
+  },
+  {
+   "jp": "ラスボス",
+   "short_jp": "ラスボス",
+   "en": "Final Boss",
+   "short_en": "Final Boss",
+   "gender": "none",
+   "source": "own",
+   "notes": "Table name."
+  },
+  {
+   "jp": "メダロット研究所",
+   "short_jp": "メダロット研究所",
+   "en": "Medarot Lab",
+   "short_en": "Medarot Lab",
+   "gender": "none",
+   "source": "own",
+   "notes": "Organisation."
+  },
+  {
+   "jp": "ＭＭＦ",
+   "short_jp": "ＭＭＦ",
+   "en": "MMF",
+   "short_en": "MMF",
+   "gender": "none",
+   "source": "own",
+   "notes": "Special unit from Medarot Dual."
+  },
+  {
+   "jp": "ダミーマン",
+   "short_jp": "ダミーマン",
+   "en": "Dummy Man",
+   "short_en": "Dummy Man",
+   "gender": "none",
+   "source": "own",
+   "notes": "Training opponent."
+  },
+  {
+   "jp": "顔無し",
+   "short_jp": "顔無し",
+   "en": "Faceless",
+   "short_en": "Faceless",
+   "gender": "none",
+   "source": "own",
+   "notes": "Table entry without a portrait."
+  },
+  {
+   "jp": "カーミラ・エリザベート",
+   "short_jp": "",
+   "en": "Carmilla Elisabeth",
+   "short_en": "",
+   "gender": "female",
+   "source": "own",
+   "notes": "ChrSel_Name picture only: leftover drawn in Laura Bathory's slot. Draw \"Laura Bathory\" there."
+  },
+  {
+   "jp": "坂田リオ",
+   "short_jp": "",
+   "en": "Rio Sakata",
+   "short_en": "Rio",
+   "gender": "male",
+   "source": "game text (kana)",
+   "notes": "Riko's grandfather, legendary Robattle master; Mirei's teacher. Not seen."
+  },
+  {
+   "jp": "大地まこと",
+   "short_jp": "",
+   "en": "Makoto Daichi",
+   "short_en": "",
+   "gender": "unspecified",
+   "source": "own",
+   "notes": "Ran's idol, of the Kuroyurizuka Revue."
+  },
+  {
+   "jp": "オスカー",
+   "short_jp": "",
+   "en": "Oscar",
+   "short_en": "",
+   "gender": "unspecified",
+   "source": "own",
+   "notes": "Name in Ran's play talk."
+  },
+  {
+   "jp": "アントニーニ",
+   "short_jp": "",
+   "en": "Antonini",
+   "short_en": "",
+   "gender": "unspecified",
+   "source": "own",
+   "notes": "Name in Ran's play talk."
+  },
+  {
+   "jp": "モックン",
+   "short_jp": "",
+   "en": "Mokkun",
+   "short_en": "",
+   "gender": "unspecified",
+   "source": "own",
+   "notes": "Arisu's spider shikigami."
+  },
+  {
+   "jp": "メタビー",
+   "short_jp": "メタビー",
+   "en": "Metabee",
+   "short_en": "Metabee",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Minori's partner; belonged to her mother's generation. Brash, foul-mouthed, fiercely loyal. Rough masculine speech (\"ore\"). Calls Minori by bare name, Mizuho \"Four-Eyes\" (megane buchou), Mirei \"Tatara\". Medarot."
+  },
+  {
+   "jp": "ロクショウ",
+   "short_jp": "ロクショウ",
+   "en": "Rokusho",
+   "short_en": "Rokusho",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Megumi's partner; Mirei's in her youth, then sealed. Calm, grave old soldier (first person \"watashi\"). Calls Megumi and Mirei by bare name. Medarot."
+  },
+  {
+   "jp": "ポンポンメイツ",
+   "short_jp": "ポンポンメイツ",
+   "en": "Pompom-Mate",
+   "short_en": "Pompom-Mate",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Partner of Mizuho. Medarot."
+  },
+  {
+   "jp": "ロールビューティ",
+   "short_jp": "ロールビューティ",
+   "en": "Roll Beauty",
+   "short_en": "Roll Beauty",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Partner of Toki. Medarot."
+  },
+  {
+   "jp": "ペッパーキャット",
+   "short_jp": "ペッパーキャット",
+   "en": "Peppercat",
+   "short_en": "Peppercat",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Partner of Tsubasa. Medarot."
+  },
+  {
+   "jp": "ブルースドッグ",
+   "short_jp": "ブルースドッグ",
+   "en": "Bluesdog",
+   "short_en": "Bluesdog",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Partner of Ichiko. Medarot."
+  },
+  {
+   "jp": "マッドジャグラー",
+   "short_jp": "マッドジャグラー",
+   "en": "Mad Juggler",
+   "short_en": "Mad Juggler",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Riko's partner. Cool, dry, nosy about Riko's past; standard speech against her Osaka dialect. Medarot."
+  },
+  {
+   "jp": "カネハチまーく２",
+   "short_jp": "カネハチまーく２",
+   "en": "Kanehachi Mk2",
+   "short_en": "Kanehachi Mk2",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Sakura's partner and voice. Octopus; gruff downtown big brother (\"oira\"), hates being called an octopus, dotes on Sakura. Medarot."
+  },
+  {
+   "jp": "ダイチャンコ",
+   "short_jp": "ダイチャンコ",
+   "en": "Daichanko",
+   "short_en": "Daichanko",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Shouko's partner. Earnest sumo apprentice (\"boku\"); answers \"Gottsan desu!\", calls her \"Oyakata\". Medarot."
+  },
+  {
+   "jp": "ゴクード",
+   "short_jp": "ゴクード",
+   "en": "Gokudo",
+   "short_en": "Gokudo",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Koi's partner. Monkey: \"Ooki!\". Medarot."
+  },
+  {
+   "jp": "ミネルーヴァー",
+   "short_jp": "ミネルーヴァー",
+   "en": "Minerouva",
+   "short_en": "Minerouva",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Partner of Yami. Medarot."
+  },
+  {
+   "jp": "ニンニンジャ",
+   "short_jp": "ニンニンジャ",
+   "en": "Nin-Ninja",
+   "short_en": "Nin-Ninja",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Partner of Asumi. Medarot."
+  },
+  {
+   "jp": "シミタートゥース",
+   "short_jp": "シミタートゥース",
+   "en": "Scimitar Tooth",
+   "short_en": "Scimitar Tooth",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Partner of Sayuri. Medarot."
+  },
+  {
+   "jp": "トップガンナー",
+   "short_jp": "トップガンナー",
+   "en": "Top Gunner",
+   "short_en": "Top Gunner",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Kiyomi's partner \"TG\". Taciturn: \"OK... Yes, Ma'am\"; cool adult feminine speech, calls Kiyomi \"Master\". Medarot."
+  },
+  {
+   "jp": "シュタインベルガ",
+   "short_jp": "シュタインベルガ",
+   "en": "Steinberger",
+   "short_en": "Steinberger",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Kei's partner, called \"Frank\". Slow, gentle giant: \"Funga...\", short broken phrases, first person \"ore\". Kei's knight. Medarot."
+  },
+  {
+   "jp": "ブリュンヒルデ",
+   "short_jp": "ブリュンヒルデ",
+   "en": "Brunhilde",
+   "short_en": "Brunhilde",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Partner of Yuri. Medarot."
+  },
+  {
+   "jp": "アラクノスパイダ",
+   "short_jp": "アラクノスパイダ",
+   "en": "Arachno-Spider",
+   "short_en": "Arachno-Spider",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Partner of Arisu. Medarot."
+  },
+  {
+   "jp": "サムライ",
+   "short_jp": "サムライ",
+   "en": "Samurai",
+   "short_en": "Samurai",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Partner of Shizuka. Medarot."
+  },
+  {
+   "jp": "ウイップワールド",
+   "short_jp": "ウイップワールド",
+   "en": "Whip World",
+   "short_en": "Whip World",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Partner of Laura. Medarot."
+  },
+  {
+   "jp": "バルブブルー",
+   "short_jp": "バルブブルー",
+   "en": "Barbe Bleue",
+   "short_en": "Barbe Bleue",
+   "gender": "male",
+   "source": "Medapedia",
+   "notes": "Ran's partner. Medarot."
+  },
+  {
+   "jp": "アルテミス",
+   "short_jp": "アルテミス",
+   "en": "Artemis",
+   "short_en": "Artemis",
+   "gender": "female",
+   "source": "Medapedia",
+   "notes": "Goddess Medarot, prize of the cup and final boss. Roars, no speech. Medarot."
+  }
+ ],
+ "medarots": [
+  {
+   "jp": "ボアブースター",
+   "en": "Boarbooster",
+   "source": "Medapedia",
+   "motif": "Boar",
+   "medabots_name": "Boarbooster",
+   "gender": "female"
+  },
+  {
+   "jp": "ゴーフバレット",
+   "en": "Gaufbullet",
+   "source": "Medapedia",
+   "motif": "Bat",
+   "medabots_name": "Noctobat",
+   "gender": "male"
+  },
+  {
+   "jp": "ノワールカッツェ",
+   "en": "Noire Katze",
+   "source": "Medapedia",
+   "motif": "Black cat",
+   "gender": "female"
+  },
+  {
+   "jp": "ドクタースタディ",
+   "en": "Doctor Study",
+   "source": "Medapedia",
+   "motif": "Student",
+   "medabots_name": "Dr. Bokchoy",
+   "gender": "male"
+  },
+  {
+   "jp": "ペッパーキャット",
+   "en": "Peppercat",
+   "source": "Medapedia",
+   "motif": "Cat",
+   "medabots_name": "Peppercat",
+   "gender": "female",
+   "notes": "Partner of Tsubasa."
+  },
+  {
+   "jp": "カネハチまーく２",
+   "en": "Kanehachi Mk2",
+   "source": "Medapedia",
+   "motif": "Octopus",
+   "medabots_name": "Octoclam",
+   "gender": "male",
+   "notes": "Sakura's partner and voice. Octopus; gruff downtown big brother (\"oira\"), hates being called an octopus, dotes on Sakura."
+  },
+  {
+   "jp": "バッドハッカー",
+   "en": "Badhacker",
+   "source": "Medapedia",
+   "motif": "Cockroach",
+   "gender": "male"
+  },
+  {
+   "jp": "さくらちゃんZ",
+   "en": "Sakura-Chan Z",
+   "source": "Medapedia",
+   "motif": "Dancing flower",
+   "gender": "neutral"
+  },
+  {
+   "jp": "ドンドグー",
+   "en": "DonDoguu",
+   "source": "Medapedia",
+   "motif": "Doguu",
+   "medabots_name": "Gorem-2",
+   "gender": "male"
+  },
+  {
+   "jp": "ブルースドッグ",
+   "en": "Bluesdog",
+   "source": "Medapedia",
+   "motif": "Dog",
+   "medabots_name": "Krosserdog",
+   "gender": "male",
+   "notes": "Partner of Ichiko."
+  },
+  {
+   "jp": "ムーンドラゴン",
+   "en": "Moon Dragon",
+   "source": "Medapedia",
+   "motif": "Dragon",
+   "medabots_name": "Moon Dragon",
+   "gender": "male"
+  },
+  {
+   "jp": "ドラゴンビートル",
+   "en": "Dragonbeetle",
+   "source": "Medapedia",
+   "motif": "Dragonfly",
+   "medabots_name": "Drakonfly",
+   "gender": "male"
+  },
+  {
+   "jp": "ボトムフラッシュ",
+   "en": "Bottomflash",
+   "source": "Medapedia",
+   "motif": "Firefly",
+   "medabots_name": "Fireflash",
+   "gender": "female"
+  },
+  {
+   "jp": "パステルフェアリ",
+   "en": "Pastel Fairy",
+   "source": "Medapedia",
+   "motif": "Butterfly",
+   "medabots_name": "Botafly",
+   "gender": "female"
+  },
+  {
+   "jp": "ファンシーロール",
+   "en": "Fancyroll",
+   "source": "Medapedia",
+   "motif": "Magical girl",
+   "medabots_name": "Fossilkat",
+   "gender": "female"
+  },
+  {
+   "jp": "クイーンベスパ",
+   "en": "Queen Vespa",
+   "source": "Medapedia",
+   "motif": "Wasp",
+   "gender": "female"
+  },
+  {
+   "jp": "フライファルコン",
+   "en": "Fly-Falcon",
+   "source": "Medapedia",
+   "motif": "Hawk",
+   "medabots_name": "Fly-Falcon",
+   "gender": "male"
+  },
+  {
+   "jp": "メタビー",
+   "en": "Metabee",
+   "source": "Medapedia",
+   "motif": "Rhino beetle",
+   "medabots_name": "Metabee",
+   "gender": "male",
+   "notes": "Minori's partner; belonged to her mother's generation. Brash, foul-mouthed, fiercely loyal. Rough masculine speech (\"ore\"). Calls Minori by bare name, Mizuho \"Four-Eyes\" (megane buchou), Mirei \"Tatara\"."
+  },
+  {
+   "jp": "アークビートル",
+   "en": "Arcbeetle",
+   "source": "Medapedia",
+   "motif": "Hercules beetle",
+   "medabots_name": "Arcbeetle",
+   "gender": "male",
+   "notes": "Partner of Kurumi Ayano."
+  },
+  {
+   "jp": "ブラックビートル",
+   "en": "Blackbeetle",
+   "source": "Medapedia",
+   "motif": "Rhino beetle",
+   "medabots_name": "Blakbeetle",
+   "gender": "female"
+  },
+  {
+   "jp": "サイカチス",
+   "en": "Saikachis",
+   "source": "Medapedia",
+   "motif": "Rhino beetle",
+   "medabots_name": "Saikachi",
+   "gender": "male"
+  },
+  {
+   "jp": "ガンノウズ",
+   "en": "Gun-Nose",
+   "source": "Medapedia",
+   "motif": "Rhino beetle",
+   "gender": "male"
+  },
+  {
+   "jp": "マーサイモラン",
+   "en": "Maasai Moran",
+   "source": "Medapedia",
+   "motif": "Lion",
+   "gender": "male"
+  },
+  {
+   "jp": "カソートーチュ",
+   "en": "Kasou Touchu",
+   "source": "Medapedia",
+   "motif": "Mushroom",
+   "medabots_name": "Cordy",
+   "gender": "male"
+  },
+  {
+   "jp": "ロクショウ",
+   "en": "Rokusho",
+   "source": "Medapedia",
+   "motif": "Stag beetle",
+   "medabots_name": "Rokusho",
+   "gender": "male",
+   "notes": "Megumi's partner; Mirei's in her youth, then sealed. Calm, grave old soldier (first person \"watashi\"). Calls Megumi and Mirei by bare name."
+  },
+  {
+   "jp": "ブラックスタッグ",
+   "en": "Blackstag",
+   "source": "Medapedia",
+   "motif": "Stag beetle",
+   "medabots_name": "Black-Stag",
+   "gender": "female"
+  },
+  {
+   "jp": "ドークス",
+   "en": "Dorcus",
+   "source": "Medapedia",
+   "motif": "Stag beetle",
+   "medabots_name": "Roks",
+   "gender": "male"
+  },
+  {
+   "jp": "サンジューロ",
+   "en": "Sanjuro",
+   "source": "Medapedia",
+   "motif": "Stag beetle",
+   "gender": "male"
+  },
+  {
+   "jp": "ピュアマーメイド",
+   "en": "Pure Mermaid",
+   "source": "Medapedia",
+   "motif": "Mermaid",
+   "medabots_name": "Oceana",
+   "gender": "female"
+  },
+  {
+   "jp": "サーティーン",
+   "en": "Thirteen",
+   "source": "Medapedia",
+   "motif": "Mantis",
+   "gender": "female"
+  },
+  {
+   "jp": "セントナース",
+   "en": "Saintnurse",
+   "source": "Medapedia",
+   "motif": "Nurse",
+   "medabots_name": "Neutranurse",
+   "gender": "female"
+  },
+  {
+   "jp": "ニンニンジャ",
+   "en": "Nin-Ninja",
+   "source": "Medapedia",
+   "motif": "Ninja",
+   "medabots_name": "Nin-Ninja",
+   "gender": "male",
+   "notes": "Partner of Asumi."
+  },
+  {
+   "jp": "ナイトアーマー",
+   "en": "Knight Armor",
+   "source": "Medapedia",
+   "motif": "Knight",
+   "medabots_name": "Knight Armor",
+   "gender": "male"
+  },
+  {
+   "jp": "ヘルフェニックス",
+   "en": "HellPhoenix",
+   "source": "Medapedia",
+   "motif": "Phoenix",
+   "medabots_name": "Phoenix",
+   "gender": "male"
+  },
+  {
+   "jp": "ライノラッシュ",
+   "en": "Rhinorush",
+   "source": "Medapedia",
+   "motif": "Rhinoceros",
+   "medabots_name": "Rhinorush",
+   "gender": "male"
+  },
+  {
+   "jp": "フラッペ",
+   "en": "Frappe",
+   "source": "Medapedia",
+   "motif": "Snowman",
+   "medabots_name": "Snowbro",
+   "gender": "female"
+  },
+  {
+   "jp": "フレイムティサラ",
+   "en": "Flame Tisala",
+   "source": "Medapedia",
+   "motif": "Salamander",
+   "medabots_name": "Saldron",
+   "gender": "female"
+  },
+  {
+   "jp": "セーラーマルチ",
+   "en": "Sailor-Multi",
+   "source": "Medapedia",
+   "motif": "Sailor-fuku",
+   "medabots_name": "Sailor-Multi",
+   "gender": "female"
+  },
+  {
+   "jp": "シュートスパイダ",
+   "en": "Shoot Spider",
+   "source": "Medapedia",
+   "motif": "Spider",
+   "medabots_name": "Spidar",
+   "gender": "male"
+  },
+  {
+   "jp": "マカイロドウス",
+   "en": "Machairodus",
+   "source": "Medapedia",
+   "motif": "Sabertooth tiger",
+   "gender": "male"
+  },
+  {
+   "jp": "アタックティラノ",
+   "en": "Attack-Tyranno",
+   "source": "Medapedia",
+   "motif": "Tyrannosaurus",
+   "medabots_name": "Attack-Tyrano",
+   "gender": "male"
+  },
+  {
+   "jp": "キースタートル",
+   "en": "Keithturtle",
+   "source": "Medapedia",
+   "motif": "Tortoise",
+   "medabots_name": "Totalizer",
+   "gender": "male"
+  },
+  {
+   "jp": "ゴッドエンペラー",
+   "en": "God Emperor",
+   "source": "Medapedia",
+   "motif": "Weapon",
+   "medabots_name": "Mega-Emperor",
+   "gender": "male",
+   "notes": "Partner of Lily Rouge."
+  },
+  {
+   "jp": "レッドマタドール",
+   "en": "Red Matador",
+   "source": "Medapedia",
+   "motif": "Bull",
+   "medabots_name": "Redmatador",
+   "gender": "male"
+  },
+  {
+   "jp": "クローテングー",
+   "en": "Crow Tengu",
+   "source": "Medapedia",
+   "motif": "Crow",
+   "gender": "male"
+  },
+  {
+   "jp": "ア・ブラーゲ",
+   "en": "A-Burage",
+   "source": "Medapedia",
+   "motif": "Fox",
+   "medabots_name": "Foxuno",
+   "gender": "male"
+  },
+  {
+   "jp": "オーロラクイーン",
+   "en": "Auroraqueen",
+   "source": "Medapedia",
+   "motif": "Snow queen",
+   "medabots_name": "Auroraqueen",
+   "gender": "female"
+  },
+  {
+   "jp": "ユイチイタン",
+   "en": "Yuchitang",
+   "source": "Medapedia",
+   "motif": "Shark",
+   "medabots_name": "Sharkkan",
+   "gender": "male"
+  },
+  {
+   "jp": "ゴクード",
+   "en": "Gokudo",
+   "source": "Medapedia",
+   "motif": "Son Goku",
+   "medabots_name": "Gokudo",
+   "gender": "male",
+   "notes": "Koi's partner. Monkey: \"Ooki!\"."
+  },
+  {
+   "jp": "チベヒーモス",
+   "en": "Chi-Behemoth",
+   "source": "Medapedia",
+   "motif": "Behemoth",
+   "gender": "male"
+  },
+  {
+   "jp": "クウケンタウロス",
+   "en": "Kuu-Centaurus",
+   "source": "Medapedia",
+   "motif": "Centaur",
+   "gender": "male"
+  },
+  {
+   "jp": "ゴールドフィン",
+   "en": "Goldfin",
+   "source": "Medapedia",
+   "motif": "Goldfish",
+   "gender": "female"
+  },
+  {
+   "jp": "ミリヴァイアサン",
+   "en": "Mi-Leviathan",
+   "source": "Medapedia",
+   "motif": "Leviathan",
+   "gender": "male"
+  },
+  {
+   "jp": "クウワイバーン",
+   "en": "Kuu-Wyvern",
+   "source": "Medapedia",
+   "motif": "Wyvern",
+   "gender": "male"
+  },
+  {
+   "jp": "ハードネステン",
+   "en": "Hardness Ten",
+   "source": "Medapedia",
+   "motif": "Diamond",
+   "gender": "female"
+  },
+  {
+   "jp": "ブルーコランダム",
+   "en": "Blue Corundum",
+   "source": "Medapedia",
+   "motif": "Sapphire",
+   "gender": "female"
+  },
+  {
+   "jp": "ピジョンブラッド",
+   "en": "Pigeon Blood",
+   "source": "Medapedia",
+   "motif": "Ruby",
+   "gender": "female"
+  },
+  {
+   "jp": "テオドラベリル",
+   "en": "Teodora Beryl",
+   "source": "Medapedia",
+   "motif": "Emerald",
+   "gender": "female"
+  },
+  {
+   "jp": "ヒメダッカー",
+   "en": "Himedakker",
+   "source": "Medapedia",
+   "motif": "Medaka",
+   "gender": "female"
+  },
+  {
+   "jp": "チアンツー",
+   "en": "Jiangzhu",
+   "source": "Medapedia",
+   "motif": "Porpoise",
+   "gender": "female"
+  },
+  {
+   "jp": "スノーフェンリル",
+   "en": "Snow Fenrir",
+   "source": "Medapedia",
+   "motif": "Wolf",
+   "gender": "male"
+  },
+  {
+   "jp": "アステリオス",
+   "en": "Asterios",
+   "source": "Medapedia",
+   "motif": "Minotaur",
+   "gender": "male",
+   "notes": "Partner of Akane Suzumaru."
+  },
+  {
+   "jp": "グリード",
+   "en": "Greed",
+   "source": "Medapedia",
+   "motif": "Dragon bone",
+   "gender": "male"
+  },
+  {
+   "jp": "ブレザーメイツ",
+   "en": "Blazermate",
+   "source": "Medapedia",
+   "motif": "Blazer",
+   "gender": "female"
+  },
+  {
+   "jp": "ルージュカッツェ",
+   "en": "Rouge Katze",
+   "source": "Medapedia",
+   "motif": "Cat",
+   "gender": "female"
+  },
+  {
+   "jp": "クロムトータス",
+   "en": "Chrome Tortoise",
+   "source": "Medapedia",
+   "motif": "Tortoise",
+   "gender": "male"
+  },
+  {
+   "jp": "スピードアラート",
+   "en": "Speed Alert",
+   "source": "Medapedia",
+   "motif": "Police car",
+   "gender": "male"
+  },
+  {
+   "jp": "タービュレント",
+   "en": "Turbulent",
+   "source": "Medapedia",
+   "motif": "Sakamoto Ryoma",
+   "gender": "male"
+  },
+  {
+   "jp": "アリンスダユー",
+   "en": "Arinsu Dayuu",
+   "source": "Medapedia",
+   "motif": "Courtesan",
+   "gender": "female"
+  },
+  {
+   "jp": "サイショウグンシ",
+   "en": "Saishou Gunshi",
+   "source": "Medapedia",
+   "motif": "Zhuge Liang",
+   "gender": "male"
+  },
+  {
+   "jp": "フラッパクンフー",
+   "en": "Flapper Kung-Fu",
+   "source": "Medapedia",
+   "motif": "Kung-fu girl",
+   "gender": "female"
+  },
+  {
+   "jp": "ガルトマーン",
+   "en": "Garutman",
+   "source": "Medapedia",
+   "motif": "Garuda",
+   "gender": "neutral"
+  },
+  {
+   "jp": "マーサイライボン",
+   "en": "Maasai Laibon",
+   "source": "Medapedia",
+   "motif": "Lion",
+   "gender": "male"
+  },
+  {
+   "jp": "シミタートゥース",
+   "en": "Scimitar Tooth",
+   "source": "Medapedia",
+   "motif": "Sabertooth tiger",
+   "gender": "male",
+   "notes": "Partner of Sayuri."
+  },
+  {
+   "jp": "バスターティラノ",
+   "en": "Buster-Tyranno",
+   "source": "Medapedia",
+   "motif": "Tyrannosaurus",
+   "gender": "male"
+  },
+  {
+   "jp": "フラカン",
+   "en": "Huracan",
+   "source": "Medapedia",
+   "motif": "Huracan",
+   "gender": "male"
+  },
+  {
+   "jp": "ライトソウタツ",
+   "en": "Right Soutatsu",
+   "source": "Medapedia",
+   "motif": "Fuujin",
+   "gender": "male"
+  },
+  {
+   "jp": "タワラヤレフト",
+   "en": "Tawaraya Left",
+   "source": "Medapedia",
+   "motif": "Raijin",
+   "gender": "male"
+  },
+  {
+   "jp": "ニオーカイコー",
+   "en": "Nio-Kaiko",
+   "source": "Medapedia",
+   "motif": "Open-mouth Nio",
+   "gender": "male"
+  },
+  {
+   "jp": "ニオーヘイコー",
+   "en": "Nio-Heiko",
+   "source": "Medapedia",
+   "motif": "Closed-mouth Nio",
+   "gender": "male"
+  },
+  {
+   "jp": "ジンジャオー",
+   "en": "Jinja-Oh",
+   "source": "Medapedia",
+   "motif": "Golden horned demon",
+   "gender": "female"
+  },
+  {
+   "jp": "インジャオー",
+   "en": "Yinja-Oh",
+   "source": "Medapedia",
+   "motif": "Silver horned demon",
+   "gender": "female"
+  },
+  {
+   "jp": "スネークイーン",
+   "en": "Snaqueen",
+   "source": "Medapedia",
+   "motif": "Medusa",
+   "gender": "female"
+  },
+  {
+   "jp": "プロールバイパー",
+   "en": "Prowl Viper",
+   "source": "Medapedia",
+   "motif": "Euryale",
+   "gender": "female"
+  },
+  {
+   "jp": "イリアコフォース",
+   "en": "Iliako Force",
+   "source": "Medapedia",
+   "motif": "Apollo",
+   "gender": "male"
+  },
+  {
+   "jp": "フェガロフォース",
+   "en": "Fegaro Force",
+   "source": "Medapedia",
+   "motif": "Artemis",
+   "gender": "female"
+  },
+  {
+   "jp": "ヘルウィーバー",
+   "en": "Hellweaver",
+   "source": "Medapedia",
+   "motif": "Arachne",
+   "gender": "female"
+  },
+  {
+   "jp": "キルマシラ",
+   "en": "Kiru-Mashira",
+   "source": "Medapedia",
+   "motif": "Monkey",
+   "gender": "male"
+  },
+  {
+   "jp": "イルマシラ",
+   "en": "Iru-Mashira",
+   "source": "Medapedia",
+   "motif": "Monkey",
+   "gender": "male"
+  },
+  {
+   "jp": "コンベックス",
+   "en": "Convex",
+   "source": "Medapedia",
+   "motif": "Convex kanji (凸)",
+   "gender": "neutral"
+  },
+  {
+   "jp": "コンケーブ",
+   "en": "Concave",
+   "source": "Medapedia",
+   "motif": "Concave kanji (凹)",
+   "gender": "neutral"
+  },
+  {
+   "jp": "テッペン",
+   "en": "Teppen",
+   "source": "Medapedia",
+   "motif": "Emperor penguin",
+   "gender": "male"
+  },
+  {
+   "jp": "ホッピン",
+   "en": "Hoppin",
+   "source": "Medapedia",
+   "motif": "Rockhopper penguin",
+   "gender": "female"
+  },
+  {
+   "jp": "リトルレイシー",
+   "en": "Little Lacy",
+   "source": "Medapedia",
+   "motif": "Alice in Wonderland",
+   "gender": "female"
+  },
+  {
+   "jp": "シャペロルージュ",
+   "en": "Chapero Rouge",
+   "source": "Medapedia",
+   "motif": "Red Riding Hood",
+   "gender": "female"
+  },
+  {
+   "jp": "クロノラビット",
+   "en": "Chrono Rabbit",
+   "source": "Medapedia",
+   "motif": "White rabbit",
+   "gender": "male"
+  },
+  {
+   "jp": "テンプトバニー",
+   "en": "Tempt Bunny",
+   "source": "Medapedia",
+   "motif": "Black rabbit",
+   "gender": "female"
+  },
+  {
+   "jp": "ラピュセル",
+   "en": "La Pucelle",
+   "source": "Medapedia",
+   "motif": "Joan of Arc",
+   "gender": "female"
+  },
+  {
+   "jp": "ポンポンメイツ",
+   "en": "Pompom-Mate",
+   "source": "Medapedia",
+   "motif": "Cheerleader",
+   "gender": "female",
+   "notes": "Partner of Mizuho."
+  },
+  {
+   "jp": "ロールビューティ",
+   "en": "Roll Beauty",
+   "source": "Medapedia",
+   "motif": "Tennis player",
+   "gender": "female",
+   "notes": "Partner of Toki."
+  },
+  {
+   "jp": "マッドジャグラー",
+   "en": "Mad Juggler",
+   "source": "Medapedia",
+   "motif": "Pierrot",
+   "gender": "male",
+   "notes": "Riko's partner. Cool, dry, nosy about Riko's past; standard speech against her Osaka dialect."
+  },
+  {
+   "jp": "ダイチャンコ",
+   "en": "Daichanko",
+   "source": "Medapedia",
+   "motif": "Sumo wrestler",
+   "gender": "male",
+   "notes": "Shouko's partner. Earnest sumo apprentice (\"boku\"); answers \"Gottsan desu!\", calls her \"Oyakata\"."
+  },
+  {
+   "jp": "ミネルーヴァー",
+   "en": "Minerouva",
+   "source": "Medapedia",
+   "motif": "Owl",
+   "gender": "female",
+   "notes": "Partner of Yami."
+  },
+  {
+   "jp": "トップガンナー",
+   "en": "Top Gunner",
+   "source": "Medapedia",
+   "motif": "Airplane",
+   "gender": "female",
+   "notes": "Kiyomi's partner \"TG\". Taciturn: \"OK... Yes, Ma'am\"; cool adult feminine speech, calls Kiyomi \"Master\"."
+  },
+  {
+   "jp": "シュタインベルガ",
+   "en": "Steinberger",
+   "source": "Medapedia",
+   "motif": "Frankenstein",
+   "gender": "male",
+   "notes": "Kei's partner, called \"Frank\". Slow, gentle giant: \"Funga...\", short broken phrases, first person \"ore\". Kei's knight."
+  },
+  {
+   "jp": "ブリュンヒルデ",
+   "en": "Brunhilde",
+   "source": "Medapedia",
+   "motif": "Valkyrie",
+   "gender": "female",
+   "notes": "Partner of Yuri."
+  },
+  {
+   "jp": "トレイナー",
+   "en": "Trainer",
+   "source": "Medapedia",
+   "motif": "Training",
+   "gender": "neutral"
+  },
+  {
+   "jp": "アルテミス",
+   "en": "Artemis",
+   "source": "Medapedia",
+   "motif": "Goddess",
+   "gender": "female",
+   "notes": "Goddess Medarot, prize of the cup and final boss. Roars, no speech."
+  },
+  {
+   "jp": "サムライ",
+   "en": "Samurai",
+   "source": "Medapedia",
+   "motif": "Samurai",
+   "medabots_name": "Samurai",
+   "gender": "male",
+   "notes": "Partner of Shizuka."
+  },
+  {
+   "jp": "バルブブルー",
+   "en": "Barbe Bleue",
+   "source": "Medapedia",
+   "motif": "Bluebeard",
+   "gender": "male",
+   "notes": "Ran's partner."
+  },
+  {
+   "jp": "アラクノスパイダ",
+   "en": "Arachno-Spider",
+   "source": "Medapedia",
+   "motif": "Jorogumo",
+   "gender": "female",
+   "notes": "Partner of Arisu."
+  },
+  {
+   "jp": "ウィップワールド",
+   "en": "Whip World",
+   "source": "Medapedia",
+   "motif": "Dominatrix",
+   "gender": "female"
+  },
+  {
+   "jp": "フレットビート",
+   "en": "Fret Beat",
+   "source": "Medapedia",
+   "motif": "Guitar player",
+   "gender": "female",
+   "notes": "Partner of Matoi Himura."
+  },
+  {
+   "jp": "スラップビート",
+   "en": "Slap Beat",
+   "source": "Medapedia",
+   "motif": "Bass player",
+   "gender": "female",
+   "notes": "Partner of Rin Fuuka."
+  },
+  {
+   "jp": "メロディビート",
+   "en": "Melody Beat",
+   "source": "Medapedia",
+   "motif": "Keyboard player",
+   "gender": "female",
+   "notes": "Partner of Keiko Yamanami."
+  },
+  {
+   "jp": "ブラストビート",
+   "en": "Blast Beat",
+   "source": "Medapedia",
+   "motif": "Drummer",
+   "gender": "female",
+   "notes": "Partner of Kozue Hayashida."
+  },
+  {
+   "jp": "メタビーＧ",
+   "en": "Metabee G",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Expert Mode reward colour."
+  },
+  {
+   "jp": "メタビーG",
+   "en": "Metabee G",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Picture spelling."
+  },
+  {
+   "jp": "ロクショウＰ",
+   "en": "Rokusho P",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Expert Mode reward colour."
+  },
+  {
+   "jp": "ロクショウP",
+   "en": "Rokusho P",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Picture spelling."
+  },
+  {
+   "jp": "ウイップワールド",
+   "en": "Whip World",
+   "source": "Medapedia",
+   "gender": "female",
+   "notes": "Partner of Laura."
+  },
+  {
+   "jp": "さくらちゃん Z",
+   "en": "Sakura-Chan Z",
+   "source": "Medapedia",
+   "gender": "neutral",
+   "notes": "Spelling variant of さくらちゃんZ"
+  },
+  {
+   "jp": "さくらちゃんＺ",
+   "en": "Sakura-Chan Z",
+   "source": "Medapedia",
+   "gender": "neutral",
+   "notes": "Spelling variant of さくらちゃんZ"
+  },
+  {
+   "jp": "スネークィーン",
+   "en": "Snaqueen",
+   "source": "Medapedia",
+   "gender": "female",
+   "notes": "Spelling variant of スネークイーン"
+  },
+  {
+   "jp": "ゴットエンペラー",
+   "en": "God Emperor",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Spelling variant of ゴッドエンペラー"
+  },
+  {
+   "jp": "カネハチまーく2",
+   "en": "Kanehachi Mk2",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Spelling variant of カネハチまーく２"
+  },
+  {
+   "jp": "クィーンベスパ",
+   "en": "Queen Vespa",
+   "source": "Medapedia",
+   "gender": "female",
+   "notes": "Spelling variant of クイーンベスパ"
+  },
+  {
+   "jp": "ブルースドック",
+   "en": "Bluesdog",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Spelling variant of ブルースドッグ"
+  },
+  {
+   "jp": "クウケンタウルス",
+   "en": "Kuu-Centaurus",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Spelling variant of クウケンタウロス"
+  },
+  {
+   "jp": "イリアフォース",
+   "en": "Iliako Force",
+   "source": "Medapedia",
+   "gender": "male",
+   "notes": "Spelling variant of イリアコフォース"
+  },
+  {
+   "jp": "テスト",
+   "en": "Test",
+   "source": "own",
+   "notes": "Unused table entry."
+  }
+ ],
+ "parts": [
+  {
+   "jp": "イノシーバ",
+   "en": "Inoshiiba",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドリルゥリ",
+   "en": "Drilluri",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ウリボンド",
+   "en": "Uribond",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マッシグラーク",
+   "en": "Mashiglark",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エコロケ",
+   "en": "Echoloc",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "エレクトミサイル",
+   "en": "Elect-Missile",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マグネミサイル",
+   "en": "Magne-Missile",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "グレイブ",
+   "en": "Grave",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サンシャイン",
+   "en": "Sunshine",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ホウドー",
+   "en": "News",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ハナレテー",
+   "en": "Step Away",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ディコーラー",
+   "en": "Decorah",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アイスノウン",
+   "en": "Ice Known",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "ポイントレーダー",
+   "en": "Point Radar",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "カットレーダー",
+   "en": "Cut Radar",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "チェアリー",
+   "en": "Chairly",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ライトサーキット",
+   "en": "Light Circuit",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ライトジャブ",
+   "en": "Light Jab",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ライトブロー",
+   "en": "Light Blow",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "クイックアラート",
+   "en": "Quick Alert",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ハッチン",
+   "en": "Hatchin",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キャッチ",
+   "en": "Catch",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ツイスト",
+   "en": "Twist",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スイック",
+   "en": "Swick",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "Gリペア",
+   "en": "G Repair",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ひっかけワイヤー",
+   "en": "Wire Hook",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ずっこけワイヤー",
+   "en": "Goofy Wire",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "インライン",
+   "en": "Inline",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マンメンエガオ",
+   "en": "Full Smile",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Full-Face Smile"
+  },
+  {
+   "jp": "フレーフレ",
+   "en": "Hurray-Hurrah",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フーレフーレ",
+   "en": "Hooray-Hooray",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フユーンポット",
+   "en": "Floating Pot",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドグー",
+   "en": "Doguu",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドウタクー",
+   "en": "Bronze Bell",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドウタタクー",
+   "en": "Bronze Bang",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドカーン",
+   "en": "Kaboom",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブレストカノン",
+   "en": "Breast Cannon",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "エイムライフル",
+   "en": "Aim Rifle",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バトルライフル",
+   "en": "Battle Rifle",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ホウザー",
+   "en": "Gun Platform",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "りゅうすいしょう",
+   "en": "Dragon Crystal",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "かいふくのみず",
+   "en": "Healing Water",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ふっかつのいずみ",
+   "en": "Revival Spring",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "りゅうのねどこ",
+   "en": "Dragon's Bed",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "ハードウェイター",
+   "en": "Hard-Weighter",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヘビーウェイター",
+   "en": "Heavy-Weighter",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベリーウェイター",
+   "en": "Very-Weighter",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フライフライン",
+   "en": "Fly-Flyne",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ミズテッポー",
+   "en": "Water Gun",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "シャワー",
+   "en": "Shower",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "クレント",
+   "en": "Current",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ピカリン",
+   "en": "Sparkle",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フィールドバリア",
+   "en": "Field Barrier",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エナジーバリア",
+   "en": "Energy Barrier",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フォースバリア",
+   "en": "Force Barrier",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フラワーフライ",
+   "en": "Flower Fly",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "パルランマナ",
+   "en": "Palrunmanner",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マジカルビット",
+   "en": "Magicalbit",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "テロレタボム",
+   "en": "Teroleta Bomb",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "パップンピップ",
+   "en": "Pa-pun-pip",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "クイーンアイ",
+   "en": "Queen Eye",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ホーネットスピア",
+   "en": "Hornet Spear",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ワスプランサー",
+   "en": "Wasp Lancer",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベスピアリ",
+   "en": "Vespiary",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バーンヘッド",
+   "en": "Burn Head",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バーンチューブ",
+   "en": "Burn Tube",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バーンカプセル",
+   "en": "Burn Capsule",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フライフォーン",
+   "en": "Fly Phone",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "メタミサイル",
+   "en": "Meta-Missile",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "メタリボルバー",
+   "en": "Meta-Revolver",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "メタマシンガン",
+   "en": "Meta-MG",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Meta-Machinegun"
+  },
+  {
+   "jp": "オチツカー",
+   "en": "Ochitsuker",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "プロミネンス",
+   "en": "Prominence",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "イグニッション",
+   "en": "Ignition",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エクスプロード",
+   "en": "Explode",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ファイアワーク",
+   "en": "Firework",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "ブラックバリスタ",
+   "en": "Black Ballista",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラックヒューザ",
+   "en": "Black Fuser",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラックブラスタ",
+   "en": "Black Blaster",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラックプレイス",
+   "en": "Black Place",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バリスター",
+   "en": "Ballista",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヒューザー",
+   "en": "Fuser",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラスター",
+   "en": "Blaster",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エンプレイス",
+   "en": "Emplace",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Enplace"
+  },
+  {
+   "jp": "ガンヘッド",
+   "en": "Gun-Head",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ガンマグナム",
+   "en": "Gun-Magnum",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ガンガトリング",
+   "en": "Gun-Gatling",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "コンペンセイター",
+   "en": "Compensator",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヴィチュア",
+   "en": "Vitchua",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ンゴロンゴロ",
+   "en": "Ngorongoro",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ナクル",
+   "en": "Nakuru",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "セレンゲティ",
+   "en": "Serengeti",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マッシュルーム",
+   "en": "Mushroom",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "シータケ",
+   "en": "Shiitake",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マータケ",
+   "en": "Matsutake",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "インセクトサリド",
+   "en": "Insect Thallid",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アンテナ",
+   "en": "Antenna",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "チャンバラソード",
+   "en": "Chanbara Sword",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ピコペコハンマー",
+   "en": "Piko Hammer",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Picopeco Hammer"
+  },
+  {
+   "jp": "タタッカー",
+   "en": "Tatacker",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラックインコム",
+   "en": "Black Incom",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラックバイス",
+   "en": "Black Vice",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラックビート",
+   "en": "Black Beat",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラックフラック",
+   "en": "Black Flack",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ツインインコム",
+   "en": "Twin Incom",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フォーバイス",
+   "en": "Forvice",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "インテンスビート",
+   "en": "Intense Beat",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ウィンドフラック",
+   "en": "Wind Flack",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キレモノ",
+   "en": "Shrewd One",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バットウ",
+   "en": "Sword Draw",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヨウジンボー",
+   "en": "Bodyguard",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "タチマワリー",
+   "en": "Scuffler",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オールリペア",
+   "en": "All Repair",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キュアハンド",
+   "en": "Cure Hand",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "リペアアーム",
+   "en": "Repair Arm",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "シュッポー",
+   "en": "Taily",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "デルタフェイス",
+   "en": "Delta Face",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Delta face"
+  },
+  {
+   "jp": "アールサイズ",
+   "en": "R-Scythe",
+   "slot": "right arm",
+   "source": "own",
+   "notes": "Medapedia: R-scythe"
+  },
+  {
+   "jp": "エルサイズ",
+   "en": "L-Scythe",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: L-scythe"
+  },
+  {
+   "jp": "テノデーラ",
+   "en": "Tenodera",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ホーリーウォール",
+   "en": "Holy Wall",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドナー",
+   "en": "Donor",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "トランスレート",
+   "en": "Translate",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ペチコート",
+   "en": "Petticoat",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "カミカゼ",
+   "en": "Kamikaze",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "クナイ",
+   "en": "Kunai",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "ニンジャトウ",
+   "en": "Ninjatou",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "シノビアシ",
+   "en": "Shinobi Step",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "クリアシールド",
+   "en": "Clear Shield",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ナイトシールド",
+   "en": "Knight Shield",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "グレートシールド",
+   "en": "Great Shield",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "トロイモクバ",
+   "en": "Trojan Horse",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラストガン",
+   "en": "Blast Gun",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ファイアガン",
+   "en": "Fire Gun",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フレイムガン",
+   "en": "Flame Gun",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "レッドテイル",
+   "en": "Red Tail",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ライノーン",
+   "en": "Rhinorn",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サイゴンゴン",
+   "en": "Rhino Dum-Dum",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サイバーン",
+   "en": "Rhino Burn",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ジャガーノート",
+   "en": "Juggernaut",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フリップ",
+   "en": "Flip",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フラップ",
+   "en": "Flap",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フロップ",
+   "en": "Flop",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フレイバー",
+   "en": "Flavor",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フレイムヘッド",
+   "en": "Flame Head",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "フレイムハンド",
+   "en": "Flame Hand",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "フレイムアーム",
+   "en": "Flame Arm",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "フレイムテイル",
+   "en": "Flame Tail",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "バリアブルヘアー",
+   "en": "Variable Hair",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "パテリィバルカン",
+   "en": "Patter Vulcan",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ショートショット",
+   "en": "Short Shot",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フレアギャザー",
+   "en": "Flare Gather",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "レンカートラップ",
+   "en": "Low-Price Trap",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "チーパートラップ",
+   "en": "Cheaper Trap",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヤスートラップ",
+   "en": "Discount Trap",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "タッキャー",
+   "en": "Multi-Legs",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ハンターⅡ",
+   "en": "Hunter II",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "スラッシュバイト",
+   "en": "Slash Bite",
+   "slot": "right arm",
+   "source": "own",
+   "notes": "Medapedia: Slash bite"
+  },
+  {
+   "jp": "バイブロハンマー",
+   "en": "Vibro Hammer",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アンブッシュ",
+   "en": "Ambush",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブレスファイア",
+   "en": "Breath Fire",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "クラブヒット",
+   "en": "Club-Hit",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ストライクヒット",
+   "en": "Strike-Hit",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アタックレッグ",
+   "en": "Attack Leg",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "テラノスレーザー",
+   "en": "Tyranos Laser",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "メガトルレーザー",
+   "en": "Megatol Laser",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ギガントレーザー",
+   "en": "Gigant Laser",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ローラータンク",
+   "en": "Roller Tank",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "デスブレイク",
+   "en": "Death Break",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "デスミサイル",
+   "en": "Death Missile",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "デスレーザー",
+   "en": "Death Laser",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "デスクローラー",
+   "en": "Death Crawler",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ボディアタック",
+   "en": "Body Blow",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サーベル",
+   "en": "Saber",
+   "slot": "right arm",
+   "source": "own",
+   "notes": "Medapedia: Sabre"
+  },
+  {
+   "jp": "マントシールド",
+   "en": "Cape Shield",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ダッシュアタック",
+   "en": "Dash Attack",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "さんだんじゅう",
+   "en": "Shotgun",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サイクロン",
+   "en": "Cyclone",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "トルネード",
+   "en": "Tornado",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ばしょうせん",
+   "en": "Leaf Fan",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "カグツチ",
+   "en": "Kagutsuchi",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "カガビコ",
+   "en": "Kagabiko",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "ヤギハヤ",
+   "en": "Yagihaya",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "ハカーマ",
+   "en": "Hakama",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブリザード",
+   "en": "Blizzard",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アイス",
+   "en": "Ice",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フリーズ",
+   "en": "Freeze",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ソリスキー",
+   "en": "Sled Ski",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "でんどうドライバ",
+   "en": "Elec-Driver",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "プラスドライバ",
+   "en": "Plus-Driver",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マイナスドライバ",
+   "en": "Minus-Driver",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ビッタンビッタン",
+   "en": "Flip-Flap",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サムライブラスト",
+   "en": "Samurai Blast",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ビームセイバー",
+   "en": "Beam Saber",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サムライセイバー",
+   "en": "Samurai Saber",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ムシャブショー",
+   "en": "Musha Bushou",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Commander"
+  },
+  {
+   "jp": "キンカンコウ",
+   "en": "Golden Crown",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "パイルボーン",
+   "en": "Pile Bon",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ニョイロッド",
+   "en": "Nyoi Rod",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キントグー",
+   "en": "Kinto-Goo",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Near East"
+  },
+  {
+   "jp": "レイジ",
+   "en": "Rage",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アンダーメトロ",
+   "en": "Under Metro",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アンダーチューブ",
+   "en": "Under Tube",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ペダル",
+   "en": "Pedal",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "コングラッチュ",
+   "en": "Congrats",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アキュレート",
+   "en": "Accurate",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "プレシス",
+   "en": "Precise",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アクション",
+   "en": "Action",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "モナカップ",
+   "en": "Monacap",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ウィッカーワーク",
+   "en": "Wicker Work",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バスケットワーク",
+   "en": "Basket Work",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ライトフリル",
+   "en": "Light Frill",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サッド",
+   "en": "Sad",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "コースト",
+   "en": "Coast",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アショー",
+   "en": "Ashore",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "トロールネット",
+   "en": "Trawl Net",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "プレザント",
+   "en": "Pleasant",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キープアップ",
+   "en": "Keep Up",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キープアウェイ",
+   "en": "Keep Away",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ライトニング",
+   "en": "Lightning",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブリリアント",
+   "en": "Brilliant",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブリリアーマー",
+   "en": "Brilli-Armor",
+   "slot": "right arm",
+   "source": "own",
+   "notes": "Medapedia: Brilliant Armor"
+  },
+  {
+   "jp": "ブリリガーダー",
+   "en": "Brilli-Guarder",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Brilliant Guarder"
+  },
+  {
+   "jp": "コンゴーストン",
+   "en": "Vajra Stone",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "コーンフラワー",
+   "en": "Cornflower",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Corn Flower"
+  },
+  {
+   "jp": "カシミール",
+   "en": "Kashmir",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バイカラー",
+   "en": "Bicolor",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "コランダー",
+   "en": "Corunder",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Corrunder"
+  },
+  {
+   "jp": "ルビアーマー",
+   "en": "Ruby Armor",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ルビソード",
+   "en": "Ruby Sword",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ルビシールド",
+   "en": "Ruby Shield",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ルビライダー",
+   "en": "Ruby Rider",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベリルアイ",
+   "en": "Beryl Eye",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベリルライト",
+   "en": "Beryl Right",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベリルレフト",
+   "en": "Beryl Left",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベリルリング",
+   "en": "Beryl Ring",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オユーギスト",
+   "en": "Playist",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Player"
+  },
+  {
+   "jp": "メダッカハンド",
+   "en": "Killifish Hand",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "メダッカアーム",
+   "en": "Killifish Arm",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "クリークスイマー",
+   "en": "Creek Swimmer",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スナメリット",
+   "en": "Porpoised",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スナメリハンド",
+   "en": "Porpoise Hand",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スナメリアーム",
+   "en": "Porpoise Arm",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スナメリフィン",
+   "en": "Porpoise Fin",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ホワイトファング",
+   "en": "White Fang",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ウルフクロー",
+   "en": "Wolf Claw",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ウルフスラッシュ",
+   "en": "Wolf Slash",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドロミブレイカー",
+   "en": "Dromi Breaker",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ミノスホーン",
+   "en": "Minos Horn",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ミノスハンマー",
+   "en": "Minos Hammer",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ミノスシールド",
+   "en": "Minos Shield",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ミノスレッグ",
+   "en": "Minos Leg",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アシュラル",
+   "en": "Ashura",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スカソル",
+   "en": "Scarsol",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スカブレン",
+   "en": "Scubrene",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エンブレント",
+   "en": "Embrent",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: In Brent"
+  },
+  {
+   "jp": "ベスト",
+   "en": "Vest",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アシスタント",
+   "en": "Assistant",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スペアパーツ",
+   "en": "Spare Parts",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Spare Part"
+  },
+  {
+   "jp": "フレアスカート",
+   "en": "Flare Skirt",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エクスプレス",
+   "en": "Express",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エクレール",
+   "en": "Eclair",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "リュミエール",
+   "en": "Lumiere",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エレガントモード",
+   "en": "Elegant Mode",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "トータスガード",
+   "en": "Tortoise Guard",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ディオレーザー",
+   "en": "Dio Laser",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ユニゾンレーザー",
+   "en": "Unison Laser",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "カメタンク",
+   "en": "Kame Tank",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "レディゼット",
+   "en": "Lady Z",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "クロイワ",
+   "en": "Kuroiwa",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ダイモン",
+   "en": "Daimon",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エクストリーム",
+   "en": "Extreme",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ココロハイツモ",
+   "en": "Heart's Always",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Your Heart Must Be"
+  },
+  {
+   "jp": "クヨ２シテチャカ",
+   "en": "Mopey Chaka",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "イカンゼヨシユキ",
+   "en": "Nope Yoshiyuki",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Yoshiyuki Mustn't"
+  },
+  {
+   "jp": "タイヘイヨウゼヨ",
+   "en": "The Pacific",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: As The Pacific"
+  },
+  {
+   "jp": "アタマデアリンス",
+   "en": "Atama Arinsu",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Atama de Arinsu"
+  },
+  {
+   "jp": "ミギウデアリンス",
+   "en": "Migiude Arinsu",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヒダリテアリンス",
+   "en": "Hidari Arinsu",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Hidarite Arinsu"
+  },
+  {
+   "jp": "アシデアリンス",
+   "en": "Ashi de Arinsu",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "テンカーサンブ",
+   "en": "Three Kingdoms",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Divide The World In Three"
+  },
+  {
+   "jp": "キソクヲノーブ",
+   "en": "Full Stride",
+   "slot": "right arm",
+   "source": "own",
+   "notes": "Medapedia: Show Your Ability"
+  },
+  {
+   "jp": "ガリョーホースウ",
+   "en": "Dragon-Phoenix",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Unrecognized Genius"
+  },
+  {
+   "jp": "サンコーノーレイ",
+   "en": "Three Visits",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Confidence And Courtesy"
+  },
+  {
+   "jp": "ファンウェイ",
+   "en": "Fang Wei",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "カスイショー",
+   "en": "Kasui Palm",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "ポンケーン",
+   "en": "Beng Quan",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "タォルー",
+   "en": "Taolu",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "スパルナー",
+   "en": "Suparna",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ラサーヤナー",
+   "en": "Rasayana",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ラクターパクシャ",
+   "en": "Rakta-Paksha",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヴァーハナー",
+   "en": "Vahana",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ガトゥニ",
+   "en": "Ngatuny",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ルング",
+   "en": "Rungu",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オロマイオ",
+   "en": "Olomaiyo",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エンジラキノト",
+   "en": "Engilakinoto",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ハンターⅢ",
+   "en": "Hunter-III",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キリングバイト",
+   "en": "Killing Bite",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ジャックハンマー",
+   "en": "Jackhammer",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "インキュベイト",
+   "en": "Incubate",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブレスメルト",
+   "en": "Breath Melt",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "Gクラブ",
+   "en": "G Club",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "Gハンマー",
+   "en": "G Hammer",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バスターレッグ",
+   "en": "Buster Leg",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "テンペスター",
+   "en": "Tempester",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "ベンタロン",
+   "en": "Ventarron",
+   "slot": "right arm",
+   "source": "own",
+   "notes": "Medapedia: Ventarrón"
+  },
+  {
+   "jp": "ラファガ",
+   "en": "Rafaga",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Ráfaga"
+  },
+  {
+   "jp": "トルメンタ",
+   "en": "Tormenta",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フウハク",
+   "en": "Fuuhaku",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ナルカゼ",
+   "en": "Narukaze",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "レップウ",
+   "en": "Reppuu",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "シップウ",
+   "en": "Shippuu",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ライコウ",
+   "en": "Raikou",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ナルカミ",
+   "en": "Narukami",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ライデン",
+   "en": "Raiden",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ジンライ",
+   "en": "Jinrai",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キュードーヘッド",
+   "en": "Seeker Head",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Truth-seeking Head"
+  },
+  {
+   "jp": "コンゴウショウ",
+   "en": "Vajra Pestle",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マントラスライス",
+   "en": "Mantra Slice",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スタートレッグ",
+   "en": "Start Leg",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サトリヘッド",
+   "en": "Satori Head",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Enlightenment Head"
+  },
+  {
+   "jp": "コンゴウケン",
+   "en": "Vajra Fist",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ネハンマー",
+   "en": "Nirvana Hammer",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Parinirvana Hammer"
+  },
+  {
+   "jp": "ピリオドレッグ",
+   "en": "Period Leg",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベニヒサゴ",
+   "en": "Crimson Gourd",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ナナホシ",
+   "en": "Seven Stars",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バショーファン",
+   "en": "Palm-Leaf Fan",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Banana Leaf Fan"
+  },
+  {
+   "jp": "ヘイチョーザン",
+   "en": "Flat-Top Peak",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Flat Peak Mountain"
+  },
+  {
+   "jp": "ジョーヘイ",
+   "en": "Purifying Pot",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "コーキンロープ",
+   "en": "Golden Rope",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "シチセイ",
+   "en": "Seven Star",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "レンゲドー",
+   "en": "Lotus Cave",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "クビチョンパー",
+   "en": "Neck Chopper",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Decapitated Neck"
+  },
+  {
+   "jp": "ストーンシールド",
+   "en": "Stone Shield",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サーペントバイス",
+   "en": "Serpent Vice",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オロチドライブ",
+   "en": "Orochi Drive",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "メドゥシアナ",
+   "en": "Medusiana",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ウロボロハンド",
+   "en": "Urobolo Hand",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アスクレーピオス",
+   "en": "Asklepios",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "リックラック",
+   "en": "Licklack",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ソレイユテット",
+   "en": "Soleil Tete",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Soleil Tête"
+  },
+  {
+   "jp": "アガナベルアS",
+   "en": "Agana Belea S",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヘリオスブレード",
+   "en": "Helios Blade",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "デルフォイ",
+   "en": "Delphi",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ルナヴィサージュ",
+   "en": "Luna Visage",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "セレーネソード",
+   "en": "Selene Sword",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アガナベルアG",
+   "en": "Agana Belea G",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エフェソス",
+   "en": "Ephesus",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "デマルコフ",
+   "en": "Demarkov",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヴェノム",
+   "en": "Venom",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "カーネイジ",
+   "en": "Carnage",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アラクネー",
+   "en": "Arachne",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Arachné"
+  },
+  {
+   "jp": "エテコウ",
+   "en": "Etekou",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "サルヂエ",
+   "en": "Monkey Wits",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "サルカエコウトウ",
+   "en": "Sarukaekoutou",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "サルガエリ",
+   "en": "Monkey Flip",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "エテキチ",
+   "en": "Etekichi",
+   "slot": "head",
+   "source": "own",
+   "notes": "Medapedia: Simon / Etekichi"
+  },
+  {
+   "jp": "サルシバイ",
+   "en": "Monkey Show",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サルカニカッセン",
+   "en": "Monkey vs Crab",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Sarukani Kassen"
+  },
+  {
+   "jp": "サルマイ",
+   "en": "Monkey Dance",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オンスローター",
+   "en": "Onslaughter",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ラッシャー",
+   "en": "Rusher",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アサルター",
+   "en": "Assaulter",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "コリジョナー",
+   "en": "Collisioner",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "リセッター",
+   "en": "Resetter",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "レシーバー",
+   "en": "Receiver",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "トラスター",
+   "en": "Truster",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バイオレントリー",
+   "en": "Violently",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ビークミサイル",
+   "en": "Beak Missile",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "マケレルストール",
+   "en": "Mackerel Stall",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "マケレルシールド",
+   "en": "Mackerel Shield",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "ブロードポーチ",
+   "en": "Brood Pouch",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "コングスベルグ",
+   "en": "Kongsberg",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "クリルガード",
+   "en": "Krill Guard",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "スキャッズボム",
+   "en": "Scads Bomb",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "ジャンピングＪ",
+   "en": "Jumping J",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "ロングネック",
+   "en": "Longneck",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フラミンマレット",
+   "en": "Flamin Mallet",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヘッジホッグ",
+   "en": "Hedgehog",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ティーパーティ",
+   "en": "Tea Party",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "ＲＲＨ",
+   "en": "RRH",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "ブレッドミルク",
+   "en": "Bread Milk",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "シルバーバレット",
+   "en": "Silver Bullet",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エランドーター",
+   "en": "Errand Girl",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Errand Daughter"
+  },
+  {
+   "jp": "イナバ",
+   "en": "Inaba",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ラビットファイア",
+   "en": "Rabbit Fire",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バニートースト",
+   "en": "Bunny Toast",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "コウトモービル",
+   "en": "Sly Haremobile",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Clever Rabbit Mobile"
+  },
+  {
+   "jp": "アマミ",
+   "en": "Amami",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドンファン",
+   "en": "Don Juan",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "カサノヴァ",
+   "en": "Casanova",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ダットモービル",
+   "en": "Dash Haremobile",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Startled Hare Mobile"
+  },
+  {
+   "jp": "レボリュシオン",
+   "en": "Revolution",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サンカタリナ",
+   "en": "San Catarina",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フルールドリス",
+   "en": "Fleur de Lis",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オルレアン",
+   "en": "Orleans",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アヴァール",
+   "en": "Avare",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "クリュエル",
+   "en": "Cruel",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "デジール",
+   "en": "Desir",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Désir"
+  },
+  {
+   "jp": "テフォージュ",
+   "en": "Tiffauges",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "チアヘッド",
+   "en": "Cheer Head",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ポンポンショット",
+   "en": "Pompom Shot",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ポンポンガン",
+   "en": "Pompom Gun",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ハイジャンパー",
+   "en": "High Jumper",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エレガンスヘア",
+   "en": "Elegance Hair",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "バスターラケット",
+   "en": "Buster Racket",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "プレシャーボール",
+   "en": "Pressure Ball",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "ノーブルシューズ",
+   "en": "Noble Shoes",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マスケラーノ",
+   "en": "Mascherano",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ジャグルビットA",
+   "en": "Juggle Bit A",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ジャグルビットB",
+   "en": "Juggle Bit B",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "サーカスレッグ",
+   "en": "Circus Leg",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オーイチョー",
+   "en": "Oicho",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ミギノカイナ",
+   "en": "Miginokaina",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヒダリノカイナ",
+   "en": "Hidarinokaina",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ニマイゴシ",
+   "en": "Nimaigoshi",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "パラボリクヘッド",
+   "en": "Parabolic Head",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フリーズハンド",
+   "en": "Freeze Hand",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "プレスハンド",
+   "en": "Press Hand",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "イナーシャポッド",
+   "en": "Inertia Pod",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "AESAメット",
+   "en": "AESA Met",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スパローウイング",
+   "en": "Sparrow Wing",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "マベリクウイング",
+   "en": "Maverick Wing",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベクタースラスト",
+   "en": "Vector Thrust",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ツァールト",
+   "en": "Zart",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "シュテルケ",
+   "en": "Starke",
+   "slot": "right arm",
+   "source": "own",
+   "notes": "Medapedia: Stärke"
+  },
+  {
+   "jp": "ムーティヒ",
+   "en": "Mutig",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ドゥムコプフ",
+   "en": "Dummkopf",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "スワンプルマージ",
+   "en": "Swan Plumage",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オーディンスピア",
+   "en": "Odin Spear",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "エルダシールド",
+   "en": "Erda Shield",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ヴァルキュリア",
+   "en": "Valkyria",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アラクノレーザー",
+   "en": "Arachno Laser",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アラクノボム",
+   "en": "Arachno Bomb",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アラクノライフル",
+   "en": "Arachno Rifle",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アラクノキャリア",
+   "en": "Arachno Cart",
+   "slot": "legs",
+   "source": "own",
+   "notes": "Medapedia: Arachno Carrier"
+  },
+  {
+   "jp": "キューティマスク",
+   "en": "Cutie Mask",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ハニーウィップ",
+   "en": "Honey Whip",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "プリティピッグ",
+   "en": "Pretty Pig",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "キャロットヒール",
+   "en": "Carrot Heel",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "チョーキング",
+   "en": "Choking",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ギターソード",
+   "en": "Guitar Sword",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "レフトアーム",
+   "en": "Left Arm",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "オーバードライブ",
+   "en": "Overdrive",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブーツィーヘッド",
+   "en": "Bootsy Head",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ベースショット",
+   "en": "Bass Shot",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ジャコアーム",
+   "en": "Jaco Arm",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ジェットスラップ",
+   "en": "Jet Slap",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ロータリーヘッド",
+   "en": "Rotary Head",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アフタータッチ",
+   "en": "After Touch",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "グリッサンド",
+   "en": "Glissando",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "モグレッグ",
+   "en": "Moog Leg",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "シェルヘッド",
+   "en": "Shell Head",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブレイクべーカー",
+   "en": "Break Baker",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "パラディドハンド",
+   "en": "Paradiddler",
+   "slot": "left arm",
+   "source": "own",
+   "notes": "Medapedia: Paradiddle Hand"
+  },
+  {
+   "jp": "2Bキャタピラー",
+   "en": "2B Caterpillar",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "TRヘッド",
+   "en": "TR Head",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "TRショット",
+   "en": "TR Shot",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "TRマシンガン",
+   "en": "TR Machinegun",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "TRレッグ",
+   "en": "TR Leg",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "イッキトーセーン",
+   "en": "One-Man Army",
+   "slot": "head",
+   "source": "own"
+  },
+  {
+   "jp": "ヘイカソウジョー",
+   "en": "Heika Soujou",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "ホウテンカゲッキ",
+   "en": "Sky Piercer",
+   "slot": "left arm",
+   "source": "own"
+  },
+  {
+   "jp": "レッドハーレー",
+   "en": "Red Harley",
+   "slot": "legs",
+   "source": "own"
+  },
+  {
+   "jp": "ブレッシング",
+   "en": "Blessing",
+   "slot": "head",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "アフェクション",
+   "en": "Affection",
+   "slot": "right arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "プロテクション",
+   "en": "Protection",
+   "slot": "left arm",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "フィランソロピー",
+   "en": "Philanthropy",
+   "slot": "legs",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ブラツクヒューザ",
+   "en": "Black Fuser",
+   "slot": "right arm",
+   "source": "own"
+  },
+  {
+   "jp": "ブラックブレイス",
+   "en": "Black Place",
+   "slot": "legs",
+   "source": "own"
+  }
+ ],
+ "weapons": [
+  {
+   "jp": "ライフル",
+   "en": "Rifle",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ヘビーライフル",
+   "en": "Heavy Rifle",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ガトリング",
+   "en": "Gatling",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "メガガトリング",
+   "en": "Mega Gatling",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ミサイル",
+   "en": "Missile",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ナパーム",
+   "en": "Napalm",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ビーム",
+   "en": "Beam",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "レーザー",
+   "en": "Laser",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ハイパーレーザー",
+   "en": "Hyper Laser",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "プレス",
+   "en": "Press",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ブレイク",
+   "en": "Break",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "アンチエア射",
+   "en": "Anti-Air",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "アンチシー射",
+   "en": "Anti-Sea",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "アンチエア",
+   "en": "Anti-Air",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "アンチシー",
+   "en": "Anti-Sea",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "スタティック",
+   "en": "Static",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "トルネード",
+   "en": "Tornado",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "サンダーショット",
+   "en": "Thunder Shot",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "フリーズショット",
+   "en": "Freeze Shot",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ティンペットパンチ",
+   "en": "Tinpet Punch",
+   "source": "own"
+  },
+  {
+   "jp": "ソード",
+   "en": "Sword",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ハンマー",
+   "en": "Hammer",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ファイア",
+   "en": "Fire",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "メルト",
+   "en": "Melt",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ウェーブ",
+   "en": "Wave",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ホールド",
+   "en": "Hold",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "サンダー",
+   "en": "Thunder",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "フリーズ",
+   "en": "Freeze",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "キャンセラー",
+   "en": "Canceler",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ビームソード",
+   "en": "Beam Sword",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ブレイクハンマー",
+   "en": "Break Hammer",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "レーダーサイト",
+   "en": "Radar Sight",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "コマンダー",
+   "en": "Commander",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ヒットブースト",
+   "en": "Hit Boost",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "チャージブースト",
+   "en": "Charge Boost",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ドライブブースト",
+   "en": "Drive Boost",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ガードブースト",
+   "en": "Guard Boost",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "フルチャージ",
+   "en": "Full Charge",
+   "source": "own",
+   "notes": "Weapon table; the pictures say MF Charge."
+  },
+  {
+   "jp": "ＭＦチャージ",
+   "en": "MF Charge",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "MFチャージ",
+   "en": "MF Charge",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "アタックブースト",
+   "en": "Attack Boost",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "サイクルブースト",
+   "en": "Cycle Boost",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "たいちせいぎょ",
+   "en": "Terrain Ctrl",
+   "short": "Terrain",
+   "source": "Medapedia, Actions in Medarot Dual",
+   "notes": "Medapedia: Terrain Control (15 letters)"
+  },
+  {
+   "jp": "対地制御",
+   "en": "Terrain Ctrl",
+   "short": "Terrain",
+   "source": "Medapedia, Actions in Medarot Dual",
+   "notes": "Medapedia: Terrain Control (15 letters)"
+  },
+  {
+   "jp": "ガード",
+   "en": "Guard",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "かんぜんガード",
+   "en": "Perfect Guard",
+   "short": "P.Guard",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "完全ガード",
+   "en": "Perfect Guard",
+   "short": "P.Guard",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "しゃげきガード",
+   "en": "Shoot Guard",
+   "short": "S.Guard",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "射撃ガード",
+   "en": "Shoot Guard",
+   "short": "S.Guard",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "かくとうガード",
+   "en": "Melee Guard",
+   "short": "M.Guard",
+   "source": "own",
+   "notes": "Medapedia: Fight Guard; changed to match the skill Melee."
+  },
+  {
+   "jp": "格闘ガード",
+   "en": "Melee Guard",
+   "short": "M.Guard",
+   "source": "own",
+   "notes": "Medapedia: Fight Guard; changed to match the skill Melee."
+  },
+  {
+   "jp": "ぼうがいクリア",
+   "en": "Disrupt Clear",
+   "short": "D.Clear",
+   "source": "Medapedia, Actions in Medarot Dual",
+   "notes": "Medapedia: Disruption Clear"
+  },
+  {
+   "jp": "妨害クリア",
+   "en": "Disrupt Clear",
+   "short": "D.Clear",
+   "source": "Medapedia, Actions in Medarot Dual",
+   "notes": "Medapedia: Disruption Clear"
+  },
+  {
+   "jp": "リペア",
+   "en": "Repair",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "オールリペア",
+   "en": "All-Repair",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "Ｗリペア",
+   "en": "Double Repair",
+   "short": "W-Repair",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "Wリペア",
+   "en": "Double Repair",
+   "short": "W-Repair",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "Ｗオールリペア",
+   "en": "Dbl All-Repair",
+   "short": "W-All-Repair",
+   "source": "Medapedia, Actions in Medarot Dual",
+   "notes": "Medapedia: Double All-Repair (17 letters)"
+  },
+  {
+   "jp": "Wオールリペア",
+   "en": "Dbl All-Repair",
+   "short": "W-All-Repair",
+   "source": "Medapedia, Actions in Medarot Dual",
+   "notes": "Medapedia: Double All-Repair (17 letters)"
+  },
+  {
+   "jp": "Ｗリバイブ",
+   "en": "Double Revive",
+   "short": "W-Revive",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "Wリバイブ",
+   "en": "Double Revive",
+   "short": "W-Revive",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "リバース",
+   "en": "Reverse",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "けいぞくリペア",
+   "en": "Auto-Repair",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "継続リペア",
+   "en": "Auto-Repair",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ボムトラップ",
+   "en": "Bomb Trap",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "トラップ",
+   "en": "Trap",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ミサイルトラップ",
+   "en": "Missile Trap",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ライフルトラップ",
+   "en": "Rifle Trap",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "ビームトラップ",
+   "en": "Beam Trap",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "プレストラップ",
+   "en": "Press Trap",
+   "source": "own"
+  },
+  {
+   "jp": "ブレイクトラップ",
+   "en": "Break Trap",
+   "source": "own"
+  },
+  {
+   "jp": "サンダートラップ",
+   "en": "Thunder Trap",
+   "source": "own"
+  },
+  {
+   "jp": "リペアプラント",
+   "en": "Repair Plant",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "サイクルプラント",
+   "en": "Cycle Plant",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "プラント",
+   "en": "Plant",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "いっせいしゃげき",
+   "en": "Fusillade",
+   "source": "game file name"
+  },
+  {
+   "jp": "からたけわり",
+   "en": "Karatakewari",
+   "source": "game file name"
+  },
+  {
+   "jp": "ロックラッシャー",
+   "en": "Rock Crusher",
+   "source": "game file name"
+  },
+  {
+   "jp": "トランジション",
+   "en": "Transition",
+   "source": "game file name"
+  },
+  {
+   "jp": "ソニックショット",
+   "en": "Sonic Shot",
+   "source": "game file name"
+  },
+  {
+   "jp": "ステルスアタック",
+   "en": "Stealth Attack",
+   "source": "game file name"
+  },
+  {
+   "jp": "ボルテクス",
+   "en": "Vortex",
+   "source": "game file name"
+  },
+  {
+   "jp": "よこいっせん",
+   "en": "Yoko Issen",
+   "source": "game file name (Issen)"
+  },
+  {
+   "jp": "グレイシャー",
+   "en": "Glacier",
+   "source": "game file name"
+  },
+  {
+   "jp": "ジェノサイド",
+   "en": "Genocide",
+   "source": "game file name"
+  },
+  {
+   "jp": "バーニング",
+   "en": "Burning",
+   "source": "game file name"
+  },
+  {
+   "jp": "アタックトラップ",
+   "en": "Attack Trap",
+   "source": "game file name"
+  },
+  {
+   "jp": "ボルケイン",
+   "en": "Volcain",
+   "source": "game file name"
+  },
+  {
+   "jp": "ラブリーハート",
+   "en": "Lovely Heart",
+   "source": "game file name"
+  },
+  {
+   "jp": "ストームソーサー",
+   "en": "Storm Saucer",
+   "source": "own"
+  },
+  {
+   "jp": "バインダー",
+   "en": "Binder",
+   "source": "game file name"
+  },
+  {
+   "jp": "サバイバル",
+   "en": "Survival",
+   "source": "game file name"
+  },
+  {
+   "jp": "マジックブラスト",
+   "en": "Magic Blast",
+   "source": "game file name"
+  },
+  {
+   "jp": "ライトニング",
+   "en": "Lightning",
+   "source": "game file name"
+  },
+  {
+   "jp": "カマキリ",
+   "en": "Mantis",
+   "source": "Medapedia",
+   "notes": "Placeholder in the weapon table; the picture says Photon Bullet."
+  },
+  {
+   "jp": "パニッシュメント",
+   "en": "Punishment",
+   "source": "game file name"
+  },
+  {
+   "jp": "ホーリーゴスペル",
+   "en": "Holy Gospel",
+   "source": "game file name"
+  },
+  {
+   "jp": "ボスバーニング",
+   "en": "Boss Burning",
+   "source": "own",
+   "notes": "Boss only."
+  },
+  {
+   "jp": "MCバッドハッカー",
+   "en": "MC Badhacker",
+   "source": "Medapedia, Actions in Medarot Dual",
+   "notes": "MC = Medachange."
+  },
+  {
+   "jp": "MCブラックビートル",
+   "en": "MC Blackbeetle",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "MCサイカチス",
+   "en": "MC Saikachis",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "MCブラックスタッグ",
+   "en": "MC Blackstag",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "MCドークス",
+   "en": "MC Dorcus",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "MCガルトマーン",
+   "en": "MC Garutman",
+   "source": "Medapedia, Actions in Medarot Dual"
+  }
+ ],
+ "medals": [
+  {
+   "jp": "カブト",
+   "en": "Kabuto",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "クワガタ",
+   "en": "Kuwagata",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "ライオン",
+   "en": "Lion",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "キャット",
+   "en": "Cat",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "トータス",
+   "en": "Tortoise",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "ドッグ",
+   "en": "Dog",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "ニンジャ",
+   "en": "Ninja",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "サムライ",
+   "en": "Samurai",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "デビル",
+   "en": "Devil",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "ドラゴン",
+   "en": "Dragon",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "タイガー",
+   "en": "Tiger",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "ゴキブリ",
+   "en": "Cockroach",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "クモ",
+   "en": "Spider",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "クイーン",
+   "en": "Queen",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "ナイト",
+   "en": "Knight",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "スカイ",
+   "en": "Sky",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "サル",
+   "en": "Monkey",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "クマ",
+   "en": "Bear",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "ステルス",
+   "en": "Stealth",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "エンジェル",
+   "en": "Angel",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "カマキリ",
+   "en": "Mantis",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "ゴリラ",
+   "en": "Gorilla",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  },
+  {
+   "jp": "メガミ",
+   "en": "Goddess",
+   "source": "Medapedia, Medals in Medarot Girls Mission"
+  }
+ ],
+ "medalia": [
+  {
+   "jp": "頭守り",
+   "en": "Head Protect",
+   "short": "HD Protect",
+   "source": "own",
+   "notes": "守り lowers the chance to be hit. 改 = \"+\"."
+  },
+  {
+   "jp": "右腕守り",
+   "en": "R.Arm Protect",
+   "short": "RA Protect",
+   "source": "own"
+  },
+  {
+   "jp": "左腕守り",
+   "en": "L.Arm Protect",
+   "short": "LA Protect",
+   "source": "own"
+  },
+  {
+   "jp": "脚部守り",
+   "en": "Legs Protect",
+   "short": "LG Protect",
+   "source": "own"
+  },
+  {
+   "jp": "頭守り改",
+   "en": "Head Protect+",
+   "short": "HD Protect+",
+   "source": "own"
+  },
+  {
+   "jp": "右腕守り改",
+   "en": "R.Arm Protect+",
+   "short": "RA Protect+",
+   "source": "own"
+  },
+  {
+   "jp": "左腕守り改",
+   "en": "L.Arm Protect+",
+   "short": "LA Protect+",
+   "source": "own"
+  },
+  {
+   "jp": "脚部守り改",
+   "en": "Legs Protect+",
+   "short": "LG Protect+",
+   "source": "own"
+  },
+  {
+   "jp": "頭装甲",
+   "en": "Head Armor",
+   "short": "HD Armor",
+   "source": "own"
+  },
+  {
+   "jp": "右腕装甲",
+   "en": "R.Arm Armor",
+   "short": "RA Armor",
+   "source": "own"
+  },
+  {
+   "jp": "左腕装甲",
+   "en": "L.Arm Armor",
+   "short": "LA Armor",
+   "source": "own"
+  },
+  {
+   "jp": "脚部装甲",
+   "en": "Legs Armor",
+   "short": "LG Armor",
+   "source": "own"
+  },
+  {
+   "jp": "頭装甲改",
+   "en": "Head Armor+",
+   "short": "HD Armor+",
+   "source": "own"
+  },
+  {
+   "jp": "右腕装甲改",
+   "en": "R.Arm Armor+",
+   "short": "RA Armor+",
+   "source": "own"
+  },
+  {
+   "jp": "左腕装甲改",
+   "en": "L.Arm Armor+",
+   "short": "LA Armor+",
+   "source": "own"
+  },
+  {
+   "jp": "脚部装甲改",
+   "en": "Legs Armor+",
+   "short": "LG Armor+",
+   "source": "own"
+  },
+  {
+   "jp": "全装甲アップ",
+   "en": "All Armor Up",
+   "short": "All Armor",
+   "source": "own"
+  },
+  {
+   "jp": "全装甲アップ改",
+   "en": "All Armor Up+",
+   "short": "All Armor+",
+   "source": "own"
+  },
+  {
+   "jp": "頭冷却",
+   "en": "Head Cooling",
+   "short": "HD Cool",
+   "source": "own"
+  },
+  {
+   "jp": "右腕冷却",
+   "en": "R.Arm Cooling",
+   "short": "RA Cool",
+   "source": "own"
+  },
+  {
+   "jp": "左腕冷却",
+   "en": "L.Arm Cooling",
+   "short": "LA Cool",
+   "source": "own"
+  },
+  {
+   "jp": "脚部冷却",
+   "en": "Legs Cooling",
+   "short": "LG Cool",
+   "source": "own"
+  },
+  {
+   "jp": "頭冷却改",
+   "en": "Head Cooling+",
+   "short": "HD Cool+",
+   "source": "own"
+  },
+  {
+   "jp": "右腕冷却改",
+   "en": "R.Arm Cooling+",
+   "short": "RA Cool+",
+   "source": "own"
+  },
+  {
+   "jp": "左腕冷却改",
+   "en": "L.Arm Cooling+",
+   "short": "LA Cool+",
+   "source": "own"
+  },
+  {
+   "jp": "脚部冷却改",
+   "en": "Legs Cooling+",
+   "short": "LG Cool+",
+   "source": "own"
+  },
+  {
+   "jp": "全冷却アップ",
+   "en": "All Cooling Up",
+   "short": "All Cool",
+   "source": "own"
+  },
+  {
+   "jp": "全冷却アップ改",
+   "en": "All Cooling Up+",
+   "short": "All Cool+",
+   "source": "own"
+  },
+  {
+   "jp": "頭威力",
+   "en": "Head Power",
+   "short": "HD Power",
+   "source": "own"
+  },
+  {
+   "jp": "右腕威力",
+   "en": "R.Arm Power",
+   "short": "RA Power",
+   "source": "own"
+  },
+  {
+   "jp": "左腕威力",
+   "en": "L.Arm Power",
+   "short": "LA Power",
+   "source": "own"
+  },
+  {
+   "jp": "頭威力改",
+   "en": "Head Power+",
+   "short": "HD Power+",
+   "source": "own"
+  },
+  {
+   "jp": "右腕威力改",
+   "en": "R.Arm Power+",
+   "short": "RA Power+",
+   "source": "own"
+  },
+  {
+   "jp": "左腕威力改",
+   "en": "L.Arm Power+",
+   "short": "LA Power+",
+   "source": "own"
+  },
+  {
+   "jp": "全威力アップ",
+   "en": "All Power Up",
+   "short": "All Power",
+   "source": "own"
+  },
+  {
+   "jp": "全威力アップ改",
+   "en": "All Power Up+",
+   "short": "All Power+",
+   "source": "own"
+  },
+  {
+   "jp": "スピードスター",
+   "en": "Speedster",
+   "source": "own"
+  },
+  {
+   "jp": "スピードスター改",
+   "en": "Speedster+",
+   "source": "own"
+  },
+  {
+   "jp": "レジェンド",
+   "en": "Legend",
+   "source": "own"
+  },
+  {
+   "jp": "アルティメット",
+   "en": "Ultimate",
+   "source": "own"
+  },
+  {
+   "jp": "アンチMSGI",
+   "en": "Anti-MSGI",
+   "source": "own",
+   "notes": "Meaning of MSGI not found."
+  }
+ ],
+ "medaforces": [
+  {
+   "jp": "一斉射撃",
+   "en": "Fusillade",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "いっせいしゃげき",
+   "en": "Fusillade",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "カラタケワリ",
+   "en": "Karatakewari",
+   "source": "game file name (*Name.bcmdl)",
+   "notes": "Straight vertical split."
+  },
+  {
+   "jp": "からたけわり",
+   "en": "Karatakewari",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ロックラッシャー",
+   "en": "Rock Crusher",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "トランジション",
+   "en": "Transition",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ソニックショット",
+   "en": "Sonic Shot",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ステルスアタック",
+   "en": "Stealth Attack",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ボルテックス",
+   "en": "Vortex",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "横一閃",
+   "en": "Yoko Issen",
+   "source": "game file name (*Name.bcmdl)",
+   "notes": "Horizontal slash; the file says Issen."
+  },
+  {
+   "jp": "よこいっせん",
+   "en": "Yoko Issen",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "グレイシャー",
+   "en": "Glacier",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ジェノサイド",
+   "en": "Genocide",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "バーニング",
+   "en": "Burning",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "アタックトラップ",
+   "en": "Attack Trap",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ボルケイン",
+   "en": "Volcain",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ラブリーハート",
+   "en": "Lovely Heart",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ストームソーサー",
+   "en": "Storm Blade",
+   "source": "own",
+   "notes": "Same Medaforce as in the executable; one name used everywhere."
+  },
+  {
+   "jp": "ストームブレイド",
+   "en": "Storm Blade",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "バインダー",
+   "en": "Binder",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "サバイバル",
+   "en": "Survival",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "マジックブラスト",
+   "en": "Magic Blast",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ライトニング",
+   "en": "Lightning",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "フォトンブリット",
+   "en": "Photon Bullet",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "パニッシュメント",
+   "en": "Punishment",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "ホーリーゴスペル",
+   "en": "Holy Gospel",
+   "source": "game file name (*Name.bcmdl)"
+  },
+  {
+   "jp": "メダチェンジ",
+   "en": "Medachange",
+   "source": "game file name (*Name.bcmdl)"
+  }
+ ],
+ "schools": [
+  {
+   "jp": "女鷹農業高校",
+   "en": "Medaka Agricultural High",
+   "short": "Medaka Agri",
+   "source": "own",
+   "notes": "Minori, Mizuho. Reading Medaka inferred from the nickname."
+  },
+  {
+   "jp": "メダノー",
+   "en": "Medanou",
+   "source": "own",
+   "notes": "Nickname of Medaka."
+  },
+  {
+   "jp": "帝鳳高校",
+   "en": "Teiou High",
+   "short": "Teiou",
+   "source": "Medapedia (respelled)",
+   "notes": "Megumi, Toki. Also written 帝凰. Medapedia: Teio / Teioh."
+  },
+  {
+   "jp": "帝凰高校",
+   "en": "Teiou High",
+   "short": "Teiou",
+   "source": "Medapedia (respelled)"
+  },
+  {
+   "jp": "県立アラカワ女子高",
+   "en": "Arakawa Girls' High",
+   "short": "Arakawa",
+   "source": "own",
+   "notes": "Tsubasa, Ichiko. Prefectural."
+  },
+  {
+   "jp": "ナニワＭＲ塾",
+   "en": "Naniwa MR Academy",
+   "short": "Naniwa MR",
+   "source": "own",
+   "notes": "Riko, Sakura. A private juku; years are \"1st class\", \"2nd class\"."
+  },
+  {
+   "jp": "撫子体育大付属",
+   "en": "Nadeshiko Sports High",
+   "short": "Nadeshiko",
+   "source": "own",
+   "notes": "Shouko, Koi. Attached to a sports university."
+  },
+  {
+   "jp": "撫子体育大付属高校",
+   "en": "Nadeshiko Sports High",
+   "short": "Nadeshiko",
+   "source": "own"
+  },
+  {
+   "jp": "フジヨシ情報処理",
+   "en": "Fujiyoshi Info-Tech High",
+   "short": "Fujiyoshi",
+   "source": "own",
+   "notes": "Yami, Asumi."
+  },
+  {
+   "jp": "セレクト防衛大付属",
+   "en": "Select Defense High",
+   "short": "Select Def.",
+   "source": "own",
+   "notes": "Sayuri, Kiyomi. Attached to a defense university."
+  },
+  {
+   "jp": "ツクバＭＲ高専",
+   "en": "Tsukuba MR Tech",
+   "short": "Tsukuba MR",
+   "source": "own",
+   "notes": "Kei, Yuri. Five-year technical college."
+  },
+  {
+   "jp": "平安京女学院",
+   "en": "Heiankyou Girls' Academy",
+   "short": "Heiankyou",
+   "source": "own",
+   "notes": "Arisu, Shizuka."
+  },
+  {
+   "jp": "聖アダムス女学園",
+   "en": "St. Adams Girls' Academy",
+   "short": "St. Adams",
+   "source": "own",
+   "notes": "Laura, Ran."
+  },
+  {
+   "jp": "諸越学園",
+   "en": "Morokoshi Academy",
+   "short": "Morokoshi",
+   "source": "own",
+   "notes": "Picture only. Reading inferred."
+  }
+ ],
+ "skills": [
+  {
+   "jp": "射撃",
+   "en": "Shooting",
+   "short": "Shoot",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "格闘",
+   "en": "Melee",
+   "short": "Melee",
+   "source": "Medapedia, Actions in Medarot Dual"
+  },
+  {
+   "jp": "援護",
+   "en": "Support",
+   "short": "Aid",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Guard; Support avoids a clash with the technique Guard."
+  },
+  {
+   "jp": "回復",
+   "en": "Repair",
+   "short": "Heal",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Recovery"
+  },
+  {
+   "jp": "設置",
+   "en": "Trap",
+   "short": "Trap",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Set-up. Also covers the Plant techniques."
+  },
+  {
+   "jp": "単発",
+   "en": "Single",
+   "source": "own",
+   "notes": "Shot type."
+  },
+  {
+   "jp": "連射",
+   "en": "Rapid",
+   "source": "own",
+   "notes": "Shot type."
+  },
+  {
+   "jp": "チャージ",
+   "en": "Charge",
+   "source": "own",
+   "notes": "Shot type."
+  },
+  {
+   "jp": "フルチャージ",
+   "en": "Full Charge",
+   "source": "own",
+   "notes": "Shot type."
+  }
+ ],
+ "legs": [
+  {
+   "jp": "二脚",
+   "en": "Biped",
+   "short": "Biped",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Bipedal"
+  },
+  {
+   "jp": "多脚",
+   "en": "Multileg",
+   "short": "Multi",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Multi-leg"
+  },
+  {
+   "jp": "車両",
+   "en": "Wheeled",
+   "short": "Wheel",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "戦車",
+   "en": "Tank",
+   "short": "Tank",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "浮遊",
+   "en": "Hover",
+   "short": "Hover",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "飛行",
+   "en": "Flying",
+   "short": "Fly",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "潜水",
+   "en": "Diving",
+   "short": "Dive",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Aquatic"
+  },
+  {
+   "jp": "にきゃく",
+   "en": "Biped",
+   "short": "Biped",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Bipedal"
+  },
+  {
+   "jp": "たきゃく",
+   "en": "Multileg",
+   "short": "Multi",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Multi-leg"
+  },
+  {
+   "jp": "しゃりょう",
+   "en": "Wheeled",
+   "short": "Wheel",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "せんしゃ",
+   "en": "Tank",
+   "short": "Tank",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ふゆう",
+   "en": "Hover",
+   "short": "Hover",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ひこう",
+   "en": "Flying",
+   "short": "Fly",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "せんすい",
+   "en": "Diving",
+   "short": "Dive",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Aquatic"
+  }
+ ],
+ "personalities": [
+  {
+   "jp": "スピード",
+   "en": "Speed",
+   "source": "own"
+  },
+  {
+   "jp": "スナイパー",
+   "en": "Sniper",
+   "source": "own"
+  },
+  {
+   "jp": "パワー",
+   "en": "Power",
+   "source": "own"
+  },
+  {
+   "jp": "ハンター",
+   "en": "Hunter",
+   "source": "own"
+  },
+  {
+   "jp": "シューター",
+   "en": "Shooter",
+   "source": "own"
+  },
+  {
+   "jp": "ファイター",
+   "en": "Fighter",
+   "source": "own"
+  },
+  {
+   "jp": "アシスト",
+   "en": "Assist",
+   "source": "own"
+  },
+  {
+   "jp": "リカバリー",
+   "en": "Recovery",
+   "source": "own"
+  },
+  {
+   "jp": "リムーブ",
+   "en": "Remove",
+   "source": "own"
+  }
+ ],
+ "terms": [
+  {
+   "jp": "メダロット",
+   "en": "Medarot",
+   "source": "game graphics",
+   "notes": "Plural Medarots. Never Medabot."
+  },
+  {
+   "jp": "メダロッター",
+   "en": "Medarotter",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "ロボトル",
+   "en": "Robattle",
+   "source": "docs/ui_terms.md",
+   "notes": "Also a verb."
+  },
+  {
+   "jp": "ろぼとる",
+   "en": "Robattle",
+   "source": "own",
+   "notes": "Kana spelling, used by Koi."
+  },
+  {
+   "jp": "メダル",
+   "en": "Medal",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "メダリア",
+   "en": "Medalia",
+   "source": "Medapedia",
+   "notes": "Plural Medalia."
+  },
+  {
+   "jp": "メダフォース",
+   "en": "Medaforce",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "メダフォースゲージ",
+   "en": "Medaforce Gauge",
+   "source": "own"
+  },
+  {
+   "jp": "メダフォースバースト",
+   "en": "Medaforce Burst",
+   "source": "own"
+  },
+  {
+   "jp": "メダチェンジ",
+   "en": "Medachange",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ティンペット",
+   "en": "Tinpet",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "パーツ",
+   "en": "Part",
+   "source": "docs/ui_terms.md",
+   "notes": "Plural Parts."
+  },
+  {
+   "jp": "頭",
+   "en": "Head",
+   "short": "Head",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "右腕",
+   "en": "Right Arm",
+   "short": "R. Arm",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "左腕",
+   "en": "Left Arm",
+   "short": "L. Arm",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "脚部",
+   "en": "Legs",
+   "short": "Legs",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "装甲",
+   "en": "Armor",
+   "short": "Arm.",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "充填",
+   "en": "Charge",
+   "short": "Chg",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "冷却",
+   "en": "Cooling",
+   "short": "Cool",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "威力",
+   "en": "Power",
+   "short": "Pwr",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "回数",
+   "en": "Uses",
+   "short": "Uses",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "ダッシュ",
+   "en": "Dash",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "ジャンプ",
+   "en": "Jump",
+   "source": "own"
+  },
+  {
+   "jp": "成功",
+   "en": "Success",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "機能停止",
+   "en": "Function Ceased",
+   "source": "docs/ui_terms.md",
+   "notes": "On screens. In dialogue a Medarot is \"shut down\", never killed."
+  },
+  {
+   "jp": "性格",
+   "en": "Nature",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "スキル",
+   "en": "Skill",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "わざ",
+   "en": "Technique",
+   "short": "Tech",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "ハイパーフィニッシュ",
+   "en": "Hyper Finish",
+   "source": "own"
+  },
+  {
+   "jp": "オーガ現象",
+   "en": "Ogre Phenomenon",
+   "short": "Ogre",
+   "source": "own",
+   "notes": "Keep the link between Ogre and OGRES."
+  },
+  {
+   "jp": "オーガ",
+   "en": "Ogre",
+   "source": "own"
+  },
+  {
+   "jp": "オーガの力",
+   "en": "Power of the Ogre",
+   "source": "own"
+  },
+  {
+   "jp": "鬼",
+   "en": "oni",
+   "source": "own",
+   "notes": "\"Ogre\" when tied to the Ogre Phenomenon, \"oni\" for the monster of legend."
+  },
+  {
+   "jp": "鬼の力",
+   "en": "Power of the Ogre",
+   "source": "own"
+  },
+  {
+   "jp": "オーガマキシム",
+   "en": "Ogre Maxim",
+   "short": "OM",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia has the same name."
+  },
+  {
+   "jp": "ＯＧＲＥＳ",
+   "en": "OGRES",
+   "source": "game graphics",
+   "notes": "MR Corp system."
+  },
+  {
+   "jp": "オーガス",
+   "en": "OGRES",
+   "source": "game graphics",
+   "notes": "Kana form of the same name."
+  },
+  {
+   "jp": "シャルム",
+   "en": "Charm",
+   "source": "docs/ui_terms.md",
+   "notes": "French word in the game (Charme). Capital C always. Mirei's cry stays French: \"Venez, les Charmes!\""
+  },
+  {
+   "jp": "魅緑石",
+   "en": "Charmstone",
+   "source": "own",
+   "notes": "Green mineral (miryokuseki, pun on charm + green)."
+  },
+  {
+   "jp": "剣の末裔",
+   "en": "Descendant of the Sword",
+   "source": "own"
+  },
+  {
+   "jp": "不死の騎士",
+   "en": "undying knight",
+   "source": "own"
+  },
+  {
+   "jp": "オリジナル・メダル",
+   "en": "Original Medal",
+   "source": "own"
+  },
+  {
+   "jp": "女神杯",
+   "en": "Goddess Cup",
+   "source": "own",
+   "notes": "Everyday name."
+  },
+  {
+   "jp": "メダロット女神杯",
+   "en": "Medarot Goddess Cup",
+   "source": "own",
+   "notes": "Formal name."
+  },
+  {
+   "jp": "アルテミスカップ",
+   "en": "Artemis Cup",
+   "source": "game graphics"
+  },
+  {
+   "jp": "第10回アルテミスカップ",
+   "en": "10th Artemis Cup",
+   "source": "own"
+  },
+  {
+   "jp": "女神型メダロット",
+   "en": "goddess-type Medarot",
+   "source": "own"
+  },
+  {
+   "jp": "ＭＲ社",
+   "en": "MR Corp",
+   "source": "own"
+  },
+  {
+   "jp": "バディ",
+   "en": "Buddy",
+   "source": "own"
+  },
+  {
+   "jp": "バディリスト",
+   "en": "Buddy List",
+   "source": "own"
+  },
+  {
+   "jp": "友好度",
+   "en": "Friendship",
+   "source": "own"
+  },
+  {
+   "jp": "セレクト隊",
+   "en": "Select Force",
+   "source": "docs/ui_terms.md",
+   "notes": "Medapedia: Select Corps"
+  },
+  {
+   "jp": "ロボロボ団",
+   "en": "RoboRobo Gang",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ＭＭＦ",
+   "en": "MMF",
+   "source": "own",
+   "notes": "Elite unit from Medarot Dual."
+  },
+  {
+   "jp": "メダロット研究所",
+   "en": "Medarot Lab",
+   "source": "own"
+  },
+  {
+   "jp": "メダガチャ",
+   "en": "Medagacha",
+   "source": "own"
+  },
+  {
+   "jp": "メダルポイント",
+   "en": "Medal Points",
+   "short": "Mpt",
+   "source": "docs/ui_terms.md",
+   "notes": "Game graphics: Medal Point"
+  },
+  {
+   "jp": "マネーポイント",
+   "en": "Money Points",
+   "short": "G",
+   "source": "docs/ui_terms.md",
+   "notes": "Game graphics: Money Point"
+  },
+  {
+   "jp": "メダルポイントミッション",
+   "en": "Medal Point Mission",
+   "source": "own"
+  },
+  {
+   "jp": "ロボトルタワー",
+   "en": "Robattle Tower",
+   "source": "own",
+   "notes": "Floors: 10F, 100F. Four more: Fire, Wind, Mountain, Forest."
+  },
+  {
+   "jp": "訓練ミッション",
+   "en": "Training Mission",
+   "source": "own"
+  },
+  {
+   "jp": "チャレンジミッション",
+   "en": "Challenge Mission",
+   "source": "own"
+  },
+  {
+   "jp": "エキスパートモード",
+   "en": "Expert Mode",
+   "source": "Medapedia"
+  },
+  {
+   "jp": "ノーマル",
+   "en": "Normal",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "大会運営委員会",
+   "en": "Tournament Committee",
+   "source": "own"
+  },
+  {
+   "jp": "ナイトオウル",
+   "en": "Night Owl",
+   "source": "own",
+   "notes": "Yami's hacker group."
+  },
+  {
+   "jp": "ウィザード",
+   "en": "Wizard",
+   "source": "own",
+   "notes": "Top rank of hacker."
+  },
+  {
+   "jp": "使い魔",
+   "en": "familiar",
+   "source": "own"
+  },
+  {
+   "jp": "スーパーコンピューター「極」",
+   "en": "supercomputer Kiwami",
+   "source": "own",
+   "notes": "Parody of the K computer. Reading inferred."
+  },
+  {
+   "jp": "国防省の休日",
+   "en": "Defense Ministry Holiday",
+   "source": "own"
+  },
+  {
+   "jp": "退魔師",
+   "en": "exorcist",
+   "source": "own"
+  },
+  {
+   "jp": "陰陽師",
+   "en": "onmyouji",
+   "source": "own"
+  },
+  {
+   "jp": "式神",
+   "en": "shikigami",
+   "source": "own"
+  },
+  {
+   "jp": "魔剣",
+   "en": "cursed blade",
+   "source": "own"
+  },
+  {
+   "jp": "魔眼",
+   "en": "evil eye",
+   "source": "own"
+  },
+  {
+   "jp": "結界",
+   "en": "barrier",
+   "source": "own"
+  },
+  {
+   "jp": "鋼の傀儡師",
+   "en": "Steel Puppeteer",
+   "source": "own"
+  },
+  {
+   "jp": "鞍馬流",
+   "en": "Kurama style",
+   "source": "own"
+  },
+  {
+   "jp": "魔女",
+   "en": "the Witch",
+   "source": "own",
+   "notes": "Mirei's nickname."
+  },
+  {
+   "jp": "魔女の妹",
+   "en": "the Witch's little sister",
+   "source": "own"
+  },
+  {
+   "jp": "タタミ姉",
+   "en": "Big Sis Tatami",
+   "source": "own",
+   "notes": "Riko's name for Mirei."
+  },
+  {
+   "jp": "天翔る鉄姫",
+   "en": "Soaring Iron Princess",
+   "source": "own",
+   "notes": "Kiyomi."
+  },
+  {
+   "jp": "ＫＢＧ－３００",
+   "en": "KBG-300",
+   "source": "own",
+   "notes": "Idol group."
+  },
+  {
+   "jp": "キラボシ学園",
+   "en": "Kiraboshi Academy",
+   "source": "own"
+  },
+  {
+   "jp": "メダロットアイドル",
+   "en": "Medarot Idol",
+   "source": "own"
+  },
+  {
+   "jp": "親方",
+   "en": "Oyakata",
+   "source": "own",
+   "notes": "Sumo stable master."
+  },
+  {
+   "jp": "横綱",
+   "en": "yokozuna",
+   "source": "own"
+  },
+  {
+   "jp": "ごっつぁんです",
+   "en": "Gottsan desu!",
+   "source": "own",
+   "notes": "Sumo thanks."
+  },
+  {
+   "jp": "ＪＯＪＯ亭",
+   "en": "Jojo-tei",
+   "source": "own",
+   "notes": "Yakiniku restaurant."
+  },
+  {
+   "jp": "黒百合塚歌劇団",
+   "en": "Kuroyurizuka Revue",
+   "source": "own",
+   "notes": "Takarazuka parody (\"Black Lily\")."
+  },
+  {
+   "jp": "ベルサイユの空は赤く燃ゆ",
+   "en": "The Skies of Versailles Burn Red",
+   "source": "own",
+   "notes": "Play title."
+  },
+  {
+   "jp": "ＴＧ",
+   "en": "TG",
+   "source": "own",
+   "notes": "Top Gunner."
+  },
+  {
+   "jp": "フランク",
+   "en": "Frank",
+   "source": "own",
+   "notes": "Steinberger."
+  },
+  {
+   "jp": "あおちゃん",
+   "en": "Ao",
+   "source": "own",
+   "notes": "Mizuho's name for Yami."
+  },
+  {
+   "jp": "ダイ",
+   "en": "Dai",
+   "source": "own",
+   "notes": "Daichanko."
+  },
+  {
+   "jp": "しょこちゃん",
+   "en": "Shoko-chan",
+   "source": "own",
+   "notes": "Koi's name for Shouko."
+  },
+  {
+   "jp": "ユリっち",
+   "en": "Yuricchi",
+   "source": "own",
+   "notes": "Kei's name for Yuri."
+  },
+  {
+   "jp": "めぐちゃん",
+   "en": "Megu",
+   "source": "own",
+   "notes": "Arisu's name for Megumi."
+  },
+  {
+   "jp": "みのりん",
+   "en": "Minorin",
+   "source": "own",
+   "notes": "Arisu's name for Minori."
+  },
+  {
+   "jp": "アスミン",
+   "en": "Asumin",
+   "source": "own",
+   "notes": "Asumi."
+  },
+  {
+   "jp": "ナルちゃん",
+   "en": "Naru",
+   "source": "own",
+   "notes": "Asumi."
+  },
+  {
+   "jp": "ぐるぐるどりる",
+   "en": "Curly Drill",
+   "source": "own",
+   "notes": "Koi's name for Laura."
+  },
+  {
+   "jp": "イチ姉ェ",
+   "en": "Big Sis Ichi",
+   "source": "own",
+   "notes": "Ichiko's siblings."
+  },
+  {
+   "jp": "ヘベレケ博士",
+   "en": "Dr. Hebereke",
+   "source": "own"
+  },
+  {
+   "jp": "協力ロボトル",
+   "en": "Co-op Robattle",
+   "source": "own"
+  },
+  {
+   "jp": "あたま",
+   "en": "Head",
+   "short": "Head",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "みぎうで",
+   "en": "Right Arm",
+   "short": "R. Arm",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "ひだりうで",
+   "en": "Left Arm",
+   "short": "L. Arm",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "きゃくぶ",
+   "en": "Legs",
+   "short": "Legs",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "技",
+   "en": "Technique",
+   "short": "Tech",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "移動",
+   "en": "Move",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "チャージ時間",
+   "en": "Charge Time",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "メダロッチ",
+   "en": "Medarotch",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "ロボトルファイト！",
+   "en": "Robattle, Fight!",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "セッティング",
+   "en": "Setup",
+   "source": "docs/ui_terms.md"
+  },
+  {
+   "jp": "麻生財閥",
+   "en": "Asou Group",
+   "source": "own",
+   "notes": "Toki's family."
+  },
+  {
+   "jp": "公園",
+   "en": "Park",
+   "source": "own",
+   "notes": "Locations from here on."
+  },
+  {
+   "jp": "河川",
+   "en": "Riverbank",
+   "source": "own"
+  },
+  {
+   "jp": "競技場",
+   "en": "Stadium",
+   "source": "own"
+  },
+  {
+   "jp": "アリーナ",
+   "en": "Arena",
+   "source": "own"
+  },
+  {
+   "jp": "住宅街",
+   "en": "Residential Area",
+   "source": "own"
+  },
+  {
+   "jp": "交差点",
+   "en": "Crossroads",
+   "source": "own"
+  },
+  {
+   "jp": "雪山",
+   "en": "Snowy Mountain",
+   "source": "own"
+  },
+  {
+   "jp": "森林",
+   "en": "Forest",
+   "source": "own"
+  },
+  {
+   "jp": "海岸",
+   "en": "Seashore",
+   "source": "own"
+  },
+  {
+   "jp": "工場",
+   "en": "Factory",
+   "source": "own"
+  },
+  {
+   "jp": "廃工場",
+   "en": "Abandoned Factory",
+   "source": "own"
+  },
+  {
+   "jp": "体育館",
+   "en": "Gym",
+   "source": "own"
+  },
+  {
+   "jp": "草原",
+   "en": "Grassland",
+   "source": "own"
+  },
+  {
+   "jp": "砂漠",
+   "en": "Desert",
+   "source": "own"
+  },
+  {
+   "jp": "洞窟",
+   "en": "Cave",
+   "source": "own"
+  },
+  {
+   "jp": "雪原",
+   "en": "Snowfield",
+   "source": "own"
+  },
+  {
+   "jp": "大会決勝ステージ",
+   "en": "Cup Final Stage",
+   "source": "own"
+  },
+  {
+   "jp": "コロシアム",
+   "en": "Colosseum",
+   "source": "own"
+  },
+  {
+   "jp": "タワー",
+   "en": "Tower",
+   "source": "own"
+  },
+  {
+   "jp": "MR開発室",
+   "en": "MR Dev Lab",
+   "source": "own"
+  },
+  {
+   "jp": "ランダム",
+   "en": "Random",
+   "source": "own"
+  }
+ ]
+}

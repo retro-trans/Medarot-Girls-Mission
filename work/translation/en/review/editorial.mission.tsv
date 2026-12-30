@@ -1,0 +1,59 @@
+mission-9	Win the Robattle using Biped on Water terrain.	Win the Robattle using Biped Parts on Water terrain.
+mission-12	Shut down the opponent with an attack in the Tinpet state.	Shut down the opponent with an attack as a bare Tinpet.
+mission-15	Win the Robattle without jumping even once.	Win the Robattle without ever jumping.
+mission-19	Win the Robattle with Tank Legs without having a single Part destroyed.	Win the Robattle with Tank Legs and without losing a single Part.
+mission-20	Win the Robattle without landing even one critical hit.	Win the Robattle without landing a single critical hit.
+mission-21	Win the Robattle without letting the opponent use their Head Part even once.	Win the Robattle without ever letting the opponent use their Head Part.
+mission-23	Win the Robattle without going into cooling even once.	Win the Robattle without ever going into cooling.
+mission-27	Win the Robattle without entering Melee range even once.	Win the Robattle without ever entering Melee range.
+mission-30	Land a Medachange, then win the Robattle.	Hit the opponent with a Medachange, then win the Robattle.
+mission-37	Chain a Melee combo of 8 hits or more, then win the Robattle.	Chain a Melee combo of 8 or more hits, then win the Robattle.
+mission-41	Do not attack with any technique other than Static. Win the Robattle.	Win the Robattle using only Static to attack.
+mission-44	Win the Robattle without falling into the water even once.	Win the Robattle without ever falling into the water.
+mission-62	Win the Robattle while knocking the opponent down 5 times or fewer.	Win the Robattle while knocking the opponent down no more than 5 times.
+mission-64	Win the Robattle without using a charge attack even once.	Win the Robattle without ever using a charge attack.
+mission-98	Good Manager	Making It Last
+mission-100	Bad State	In a Bad Way
+mission-114	Care Manager	On the Mend
+mission-137	Takedown - Increased	Takedown - Extra
+mission-138	Impatient	Can't Wait
+mission-139	Shrewd	Cold and Calculating
+mission-142	Desperate Struggle	Down but Not Out
+mission-148	Breathless Exercise	No Time to Breathe
+mission-158	Win the Robattle using Biped on Water terrain.////Buddy not allowed.	Win the Robattle using Biped Parts on Water terrain.////Buddy not allowed.
+mission-161	Shut down the opponent with an attack in the Tinpet state.////Buddy allowed.	Shut down the opponent with an attack as a bare Tinpet.////Buddy allowed.
+mission-164	Win the Robattle without jumping even once.////Buddy not allowed.	Win the Robattle without ever jumping.////Buddy not allowed.
+mission-168	Win the Robattle with Tank Legs without having a single Part destroyed.////Buddy not allowed.	Win the Robattle with Tank Legs and without losing a single Part.////Buddy not allowed.
+mission-169	Win the Robattle without landing even one critical hit.////Buddy not allowed.	Win the Robattle without landing a single critical hit.////Buddy not allowed.
+mission-170	Win the Robattle without letting the opponent use their Head Part even once.////Buddy allowed.	Win the Robattle without ever letting the opponent use their Head Part.////Buddy allowed.
+mission-172	Win the Robattle without going into cooling even once.////Buddy not allowed.	Win the Robattle without ever going into cooling.////Buddy not allowed.
+mission-176	Win the Robattle without entering Melee range even once.////Buddy not allowed.	Win the Robattle without ever entering Melee range.////Buddy not allowed.
+mission-179	Land a Medachange, then win the Robattle.////Buddy allowed.	Hit the opponent with a Medachange, then win the Robattle.////Buddy allowed.
+mission-186	Chain a Melee combo of 8 hits or more, then win the Robattle.////Buddy not allowed.	Chain a Melee combo of 8 or more hits, then win the Robattle.////Buddy not allowed.
+mission-190	Do not attack with any technique other than Static. Win the Robattle.////Buddy not allowed.	Win the Robattle using only Static to attack.////Buddy not allowed.
+mission-193	Win the Robattle without falling into the water even once.////Buddy not allowed.	Win the Robattle without ever falling into the water.////Buddy not allowed.
+mission-211	Win the Robattle while knocking the opponent down 5 times or fewer.////Buddy not allowed.	Win the Robattle while knocking the opponent down no more than 5 times.////Buddy not allowed.
+mission-213	Win the Robattle without using a charge attack even once.////Buddy not allowed.	Win the Robattle without ever using a charge attack.////Buddy not allowed.
+mission-226	Drive Boost, Guard and the like can cover your weakness while your Legs are cooling.	Drive Boost, Guard, and the like can cover you while your Legs are cooling.
+mission-230	With Shoot Guard or Guard, you will no longer be knocked back.	With Shoot Guard or Guard, you won't be knocked back.
+mission-259	Build on Cycle Boost. With a Sword, you can go into a combo from a charge attack.	Build around Cycle Boost. A Sword charge attack can lead into a combo.
+mission-263	Tornado also damages the one who uses it.	Tornado also damages its user.
+mission-264	Perfect Guard is stronger used a little at a time, only as much as needed, than used nonstop.	Perfect Guard is stronger in short bursts, only when needed, than in nonstop use.
+mission-266	Guard, Shoot Guard, Anti-Sea and Missile are effective.	Guard, Shoot Guard, Anti-Sea, and Missile are effective.
+mission-267	Fire a Missile, then attack. Gatling is effective against Parts with little Armor.	Fire a Missile, then go on the attack. Gatling is effective against Parts with little Armor.
+mission-275	Fire a Missile, then attack. Basically the same as Metabee.	Fire a Missile, then go on the attack. Basically the same as Metabee.
+mission-281	If you use Thunder, the attacks that follow are sure to hit.	After you use Thunder, your next attacks are sure to hit.
+mission-341	Training for the Melee Lock, a basic of Melee. You will use Sword here.	Training for the Melee Lock, one of the basics of Melee. You will use Sword.
+mission-342	Training for combos, a basic of Melee. You will use Hammer and Sword.	Training for combos, one of the basics of Melee. You will use Hammer and Sword.
+mission-343	Training for Throwing techniques, which fly in an arc. You will use Tornado this time.	Training for Throwing techniques, which fly in an arc. You will use Tornado.
+mission-346	Training for Binding techniques, which lower the opponent's Charge and Cooling. You will use Hold here.	Training for Binding techniques, which lower the opponent's Charge and Cooling. You will use Hold.
+mission-348	Training for Melt, which damages the opponent's Armor when they use a Part.	Training for Melt, which damages the opponent's Armor whenever they use a Part.
+mission-352	Training for Optical techniques, whose Power rises with the MF Gauge. You will use Laser here.	Training for Optical techniques, whose Power rises with the MF Gauge. You will use Laser.
+mission-353	Training for Gravity techniques, which restrict the opponent's movement. You will use Break here.	Training for Gravity techniques, which restrict the opponent's movement. You will use Break.
+mission-363	Training for techniques that nullify damage from certain techniques. You will use Shoot Guard and Melee Guard.	Training for Guards that nullify damage from certain techniques. You will use Shoot Guard and Melee Guard.
+mission-371	Training for the Medaforce, which is activated by using the MF Gauge.	Training for the Medaforce, which uses up the MF Gauge.
+mission-376	Training for Tank Parts, which can take damage with the Legs.	Training for Tank Parts, whose Legs can absorb damage.
+mission-377	Training for Wheeled Parts, which excel in Dash time.	Training for Wheeled Parts, which can Dash for a long time.
+mission-381	Training for activating the Ogre Maxim.	Training to activate the Ogre Maxim.
+mission-382	Training for activating the Hyper Finish.	Training to activate the Hyper Finish.
+mission-406	Medal Point Mission completely conquered!	You completely conquered the Medal Point Mission!

@@ -1,0 +1,22 @@
+*.cia
+*.3ds
+*.cci
+*.cxi
+*.app
+incoming/
+work/source/
+work/output/
+work/emulator/
+# translation working files that still hold Japanese script text; commit only *.en.json (tools/strip_jp.py)
+work/translation/**/*.json
+!work/translation/**/*.en.json
+work/translation/en/batches/
+__pycache__/
+work/build/
+work/translation/en/*.tsv
+work/emulator/
+work/build/
+# playtest captures: only the reports are published
+work/playtests/*/screenshots/
+work/playtests/*/screenshots.json
+work/playtests/*/index.html

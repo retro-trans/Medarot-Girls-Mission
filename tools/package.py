@@ -31,7 +31,7 @@ def sha1(p):
 def one(ver, version):
     old = os.path.join(romfile.ROOT, romfile.NAMES[ver])
     new = os.path.join(OUT, romfile.NAMES[ver].replace('(Japan)', '(English v%s)' % version))
-    patch, tmp = new[:-4] + '.xdelta', new + '.tmp'
+    patch, tmp = os.path.join(OUT, 'Medarot-Girls-Mission-%s-English-v%s.xdelta' % (ver.capitalize(), version)), new + '.tmp'
     tool = os.path.join(romfile.ROOT, 'tools/romfile.py')
     if not os.path.exists(new):                          # an old image fails the check below: delete it by hand
         run(sys.executable, tool, 'build', ver, new)

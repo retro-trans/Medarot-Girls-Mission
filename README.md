@@ -14,7 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** The current version is 0.1.3, a local test build. It covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Medarot-Girls-Mission/releases/tag/v0.8.0)**, the first public one. It covers:
 
 - All 10,780 script texts: the stories of the 20 girls, battle talk, tutorials, Robattle Tower, missions, mail, descriptions and names.
 - 192 messages in the program: prompts, errors, network and save messages.
@@ -26,24 +26,26 @@ The voices stay in Japanese, and so do signs in the background scenery.
 
 ### Apply
 
-These will be the patches for 0.1.3 once it is released:
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
+**Refresh catalog**, select your Japanese `.3ds`, choose **Latest** and click **Patch**. Or patch it yourself:
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| Nintendo 3DS | Kabuto Ver. (CTR-P-BGPJ) | Decrypted Japanese `.3ds` card image | `Medarot Girls Mission - Kabuto Ver. (English v0.1.3).xdelta` |
-| Nintendo 3DS | Kuwagata Ver. (CTR-P-BGQJ) | Decrypted Japanese `.3ds` card image | `Medarot Girls Mission - Kuwagata Ver. (English v0.1.3).xdelta` |
+| Nintendo 3DS | Kabuto Ver. (CTR-P-BGPJ) | Decrypted Japanese `.3ds` card image | `Medarot-Girls-Mission-Kabuto-English-v0.8.0.xdelta` |
+| Nintendo 3DS | Kuwagata Ver. (CTR-P-BGQJ) | Decrypted Japanese `.3ds` card image | `Medarot-Girls-Mission-Kuwagata-English-v0.8.0.xdelta` |
 
-Each image must be 1,073,741,824 bytes and match these values. The patch refuses an image that does not match.
+Each image must be 1,073,741,824 bytes and match these values. The patch refuses an image that does not match, such as an encrypted
+`.3ds`, a `.cia` or a `.cxi`.
 
 | | Kabuto Ver. | Kuwagata Ver. |
 | --- | --- | --- |
 | SHA-1, Japanese | `0fe3b3d7117945dc1a914f9d6f780d218dfc9ceb` | `a6f66983b795b9f903bed2543109c676e6907f49` |
 | SHA-256, Japanese | `295d9a81288f8306f5b842b9820458d6b8c3d4c02027fcd853e4071aa63166b6` | `fa036e3ceb226c31aed75e5a95762c1238cbbc12d28922f9fd6fdfe44dc32009` |
-| SHA-1, English 0.1.3 | `62df8af8ff76eeb296977a1a18a9ace984df41d9` | `77155a360f1560cd0f64ab5a315f32ff58c5ce5c` |
+| SHA-1, English v0.8.0 | `62df8af8ff76eeb296977a1a18a9ace984df41d9` | `77155a360f1560cd0f64ab5a315f32ff58c5ce5c` |
 
 Use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Medarot Girls Mission - Kabuto Ver. (Japan).3ds" "Medarot Girls Mission - Kabuto Ver. (English v0.1.3).xdelta" "Medarot Girls Mission - Kabuto Ver. (English v0.1.3).3ds"
+    xdelta3 -d -s "Medarot Girls Mission - Kabuto Ver. (Japan).3ds" Medarot-Girls-Mission-Kabuto-English-v0.8.0.xdelta "Medarot Girls Mission - Kabuto Ver. (English v0.8.0).3ds"
 
 **The patched game has only been tested in the Azahar emulator.** Its files no longer match Nintendo's signatures, so a console would
 have to ignore them. [docs/playtest.md](docs/playtest.md) lists the risks on real hardware.
@@ -89,7 +91,7 @@ Then edit, check and build:
 python tools/review.py apply proof fixes.txt    # store them and check that they fit
 python tools/build.py mod kabuto kuwagata       # build mod folders for both versions in work/output
 python tools/build.py verify                    # read the build back and compare every text
-python tools/package.py 0.1.4                   # full images and xdelta patches (needs xdelta3)
+python tools/package.py 0.8.1                   # full images and xdelta patches (needs xdelta3)
 ```
 
 Before committing, run `python tools/strip_jp.py`. It writes the `*.en.json` files, which are the copies kept in git.

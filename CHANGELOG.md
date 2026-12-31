@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased (tools and documents only, the game files are the same as in 0.1.3)
+## 0.8.0 (2026-12-31, first public release)
+The game files are the same as in 0.1.3; only tools and documents changed.
 - README, license (noncommercial use) and GitHub repository.
 - Tools work from a fresh clone: `tools/text.py import` rebuilds the working files from the `*.en.json` copies, and the picture name lists
   are now in `work/glossary/picnames.json`.
-- `tools/package.py` checks the patches faster. `AZAHAR_ROOT` sets the emulator folder for the playtest tools.
+- `tools/package.py` checks the patches faster and names them like the release downloads. `AZAHAR_ROOT` sets the emulator folder for the playtest tools.
 
 ## 0.1.3 (local build, not released)
 Fixes from the Kuwagata playtest (`work/playtests/kuwagata-20261230-1535/report.md`).

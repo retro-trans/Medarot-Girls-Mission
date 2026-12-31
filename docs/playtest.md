@@ -1,6 +1,6 @@
 # Playtest report
 
-Versions 0.1.0 to 0.1.3, 2026-12-30. Emulator: headless Azahar, no window, no sound. Translation coverage is in `docs/coverage.md`.
+Versions 0.1.0 to 0.1.3, 2026-12-30. Release 0.8.0 has the same game files as 0.1.3. Emulator: headless Azahar, no window, no sound. Translation coverage is in `docs/coverage.md`.
 Second playtest (three cup rounds, menus, a deliberate loss, defects B01-B09): `work/playtests/kabuto-20261230-1309/report.md`, captures in `index.html` there (kept locally, not in the repository).
 First pass with defects: `work/ui/playtest-1.md`. Screens: `work/ui/screens/`.
 
